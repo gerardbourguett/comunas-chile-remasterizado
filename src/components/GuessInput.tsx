@@ -20,13 +20,14 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
           .filter((comuna) => {
             return comuna.nombre.toLowerCase().includes(query.toLowerCase());
           })
-          .slice(0, 5); // Limit suggestions
+          .slice(0, 5);
   }, [query, comunas]);
 
   return (
     <div className="w-full relative">
       <Combobox
-        onChange={(comuna: Comuna) => {
+        value={null}
+        onChange={(comuna: Comuna | null) => {
           if (comuna) {
             onGuess(comuna);
             setQuery("");
@@ -34,14 +35,13 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
         }}
         disabled={disabled}
       >
-        <div className="relative group">
-          <div className="absolute inset-0 bg-gradient-to-r from-emerald-500 to-cyan-500 rounded-xl blur opacity-25 group-hover:opacity-50 transition-opacity"></div>
+        <div className="relative">
           <Combobox.Input
-            className="w-full bg-slate-900/80 backdrop-blur-md border border-slate-600 rounded-xl py-3 md:py-4 px-4 md:px-5 text-base md:text-lg text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500/50 focus:ring-1 focus:ring-emerald-500/50 transition-all font-light"
+            className="w-full bg-parchment border border-sepia rounded-xl py-3 md:py-4 px-4 md:px-5 text-base md:text-lg text-navy placeholder-ink/30 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-all font-body italic shadow-[inset_0_2px_4px_rgba(139,119,86,0.1)]"
+            value={query}
             onChange={(event: ChangeEvent<HTMLInputElement>) =>
               setQuery(event.target.value)
             }
-            displayValue={(comuna: Comuna) => comuna?.nombre}
             placeholder="Escribe una comuna..."
             autoComplete="off"
           />
@@ -54,7 +54,7 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
               initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
-              className="absolute z-50 w-full mt-2 bg-slate-900/90 backdrop-blur-2xl border border-slate-700/50 rounded-xl shadow-2xl overflow-hidden py-1 max-h-60 overflow-y-auto"
+              className="absolute z-50 w-full mt-2 bg-parchment-light border border-sepia rounded-xl shadow-[0_4px_16px_rgba(139,119,86,0.15)] overflow-hidden py-1 max-h-60 overflow-y-auto"
             >
               {filteredComunas.map((comuna) => (
                 <Combobox.Option
@@ -62,15 +62,15 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
                   value={comuna}
                   className={({ active }) =>
                     clsx(
-                      "cursor-pointer select-none py-3 px-5 transition-colors border-b border-white/5 last:border-none",
+                      "cursor-pointer select-none py-3 px-5 transition-colors border-b border-sepia/30 last:border-none",
                       active
-                        ? "bg-emerald-500/20 text-emerald-300"
-                        : "text-slate-300"
+                        ? "bg-gold/10 text-terracotta"
+                        : "text-navy"
                     )
                   }
                 >
-                  <span className="font-bold block">{comuna.nombre}</span>
-                  <span className="text-[10px] text-slate-500 uppercase tracking-wider">
+                  <span className="font-display font-bold block">{comuna.nombre}</span>
+                  <span className="text-[10px] text-ink/40 font-body uppercase tracking-wider">
                     {comuna.regionShow}
                   </span>
                 </Combobox.Option>

@@ -29,4 +29,14 @@ export interface Guess {
   showDirection: boolean;
 }
 
+export interface Hint {
+  type: "region" | "province" | "letter";
+  label: string;
+  value: string;
+}
+
+export type TimelineEntry =
+  | { kind: "guess"; data: Guess }
+  | { kind: "hint"; data: Hint };
+
 export type GameStatus = "playing" | "won" | "lost";

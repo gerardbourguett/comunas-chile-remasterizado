@@ -30,15 +30,15 @@ export const getBearing = (from: Comuna, to: Comuna): number => {
   return (brngDeg + 360) % 360;
 };
 
-export const getDirectionEmoji = (bearing: number): string => {
-  if (bearing >= 337.5 || bearing < 22.5) return "⬆️";
-  if (bearing >= 22.5 && bearing < 67.5) return "↗️";
-  if (bearing >= 67.5 && bearing < 112.5) return "➡️";
-  if (bearing >= 112.5 && bearing < 157.5) return "↘️";
-  if (bearing >= 157.5 && bearing < 202.5) return "⬇️";
-  if (bearing >= 202.5 && bearing < 247.5) return "↙️";
-  if (bearing >= 247.5 && bearing < 292.5) return "⬅️";
-  if (bearing >= 292.5 && bearing < 337.5) return "↖️";
+export const getDirectionLabel = (bearing: number): string => {
+  if (bearing >= 337.5 || bearing < 22.5) return "N";
+  if (bearing >= 22.5 && bearing < 67.5) return "NE";
+  if (bearing >= 67.5 && bearing < 112.5) return "E";
+  if (bearing >= 112.5 && bearing < 157.5) return "SE";
+  if (bearing >= 157.5 && bearing < 202.5) return "S";
+  if (bearing >= 202.5 && bearing < 247.5) return "SO";
+  if (bearing >= 247.5 && bearing < 292.5) return "O";
+  if (bearing >= 292.5 && bearing < 337.5) return "NO";
   return "";
 };
 
