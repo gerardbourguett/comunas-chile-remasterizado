@@ -7,10 +7,14 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "seed:comunas": "bun run scripts/seed-comunas.ts"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.9",
+    "@supabase/auth-ui-react": "^0.4.7",
+    "@supabase/auth-ui-shared": "^0.1.8",
+    "@supabase/supabase-js": "^2.95.2",
     "clsx": "^2.1.1",
     "framer-motion": "^12.24.11",
     "react": "^19.2.0",

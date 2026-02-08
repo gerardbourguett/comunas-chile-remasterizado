@@ -74,7 +74,7 @@ export const HelpModal = ({ isOpen, onClose }: HelpModalProps) => {
                   <div className="bg-terracotta/10 border border-terracotta/30 rounded-xl p-4">
                     <p className="text-navy text-sm font-body text-center">
                       <b className="font-display">6 INTENTOS</b> para descubrir la comuna. <br />
-                      Cada pista consume 1 intento. Maximo 3 pistas.
+                      Las pistas cuestan intentos (1, 2, 2). Maximo 3 pistas.
                     </p>
                   </div>
                 </section>
@@ -101,8 +101,8 @@ export const HelpModal = ({ isOpen, onClose }: HelpModalProps) => {
                   />
                   <CheckExplanation
                     numeral="IV"
-                    title="IDH"
-                    desc="Indice de Desarrollo Humano (2005). Indica si el nivel de desarrollo es similar (Alto, Medio, etc)."
+                    title="Densidad"
+                    desc="Densidad poblacional (hab/km²). Si ves (+), la comuna oculta es MAS densa. Si ves (-), es MENOS densa."
                   />
                   <CheckExplanation
                     numeral="V"
@@ -118,19 +118,27 @@ export const HelpModal = ({ isOpen, onClose }: HelpModalProps) => {
 
                   <CheckExplanation
                     numeral="I"
-                    title="Region"
-                    desc="Revela la region de la comuna secreta."
+                    title="Zona Geografica (1 intento)"
+                    desc="Revela la zona geografica: Norte Grande, Norte Chico, Central, Centro-Sur, Sur o Austral."
                   />
                   <CheckExplanation
                     numeral="II"
-                    title="Provincia"
-                    desc="Revela la provincia de la comuna secreta."
+                    title="Region (2 intentos)"
+                    desc="Revela la region de la comuna secreta."
                   />
                   <CheckExplanation
                     numeral="III"
-                    title="Primera Letra"
-                    desc="Revela la primera letra del nombre de la comuna."
+                    title="Provincia (2 intentos)"
+                    desc="Revela la provincia de la comuna secreta."
                   />
+                </section>
+
+                <section>
+                  <div className="bg-terracotta/10 border border-terracotta/30 rounded-xl p-4 mb-4">
+                    <p className="text-navy text-sm font-body text-center">
+                      <b className="font-display">PENALIZACION:</b> Si tu intento queda a mas de <b>1.000 km</b>, consume <b>2 intentos</b> en vez de 1.
+                    </p>
+                  </div>
                 </section>
 
                 <section>

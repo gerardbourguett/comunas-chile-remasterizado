@@ -25,6 +25,10 @@ body {
   position: relative;
 }
 
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
 /* Paper texture */
 body::before {
   content: "";

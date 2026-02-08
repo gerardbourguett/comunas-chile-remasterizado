@@ -71,6 +71,41 @@ export const isCapital = (code: string): boolean => {
   return comuna === "01";
 };
 
+// Zona Geografica from region code
+export const getZona = (code: string): string => {
+  const region = parseCut(code).region;
+  switch (region) {
+    case "15": case "01": case "02":
+      return "Norte Grande";
+    case "03": case "04":
+      return "Norte Chico";
+    case "05": case "13": case "06":
+      return "Zona Central";
+    case "07": case "16": case "08":
+      return "Centro-Sur";
+    case "09": case "14": case "10":
+      return "Sur";
+    case "11": case "12":
+      return "Austral";
+    default:
+      return "Desconocida";
+  }
+};
+
+// Population density (hab/km²)
+export const getDensity = (comuna: Comuna): number => {
+  if (!comuna.poblacion || !comuna.superficie || comuna.superficie === 0) return 0;
+  return comuna.poblacion / comuna.superficie;
+};
+
+export const getDensityLevel = (comuna: Comuna): string => {
+  const d = getDensity(comuna);
+  if (d >= 500) return "Muy alta";
+  if (d >= 50) return "Alta";
+  if (d >= 10) return "Media";
+  return "Baja";
+};
+
 function deg2rad(deg: number) {
   return deg * (Math.PI / 180);
 }

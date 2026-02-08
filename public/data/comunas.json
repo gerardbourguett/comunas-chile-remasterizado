@@ -11,7 +11,10 @@
     "superficie": 176,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Antonio",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Claudio Arrau, pianista chileno, veraneaba frecuentemente en esta localidad costera",
+    "hecho": "Fundada oficialmente en 1850, se convirtió en balneario predilecto de la aristocracia santiaguina",
+    "dato_curioso": "Alberga la piscina más grande del mundo según Guinness Records, con 1 kilómetro de largo"
   },
   {
     "code": "13502",
@@ -25,7 +28,10 @@
     "superficie": 845,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Melipilla",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Cacique Alhué, líder picunche que dio nombre a la zona durante la época colonial",
+    "hecho": "Fue zona de enfrentamientos durante las guerras de Arauco en el siglo XVI",
+    "dato_curioso": "Su nombre proviene del mapudungún y significa 'lugar donde hay alhuén', un arbusto medicinal"
   },
   {
     "code": "08314",
@@ -39,7 +45,10 @@
     "superficie": 2124.6,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lonko Galvarino, guerrero mapuche-pehuenche que defendió estas tierras ancestrales",
+    "hecho": "Creada en 2003, es una de las comunas más jóvenes y con mayor población pehuenche",
+    "dato_curioso": "Alberga el territorio ancestral pehuenche donde crece la araucaria, árbol sagrado que da piñones"
   },
   {
     "code": "03302",
@@ -53,7 +62,10 @@
     "superficie": 5939,
     "regionShow": "Atacama",
     "provinciaShow": "Huasco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gabriela Mistral visitó frecuentemente el valle, inspirándose en sus paisajes para su poesía",
+    "hecho": "Fundada en 1893, fue centro minero importante durante el auge de la plata y cobre",
+    "dato_curioso": "Produce el famoso pisco Alto del Carmen, uno de los más premiados de Chile"
   },
   {
     "code": "01107",
@@ -67,7 +79,10 @@
     "superficie": 5729,
     "regionShow": "Tarapacá",
     "provinciaShow": "Iquique",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "María Teresa Rodríguez, activista por los derechos humanos nacida en la zona",
+    "hecho": "Creada como comuna en 2004, separándose de Iquique tras años de demandas sociales",
+    "dato_curioso": "Construida sobre el acantilado costero más alto de Chile, a 600 metros sobre el mar"
   },
   {
     "code": "10202",
@@ -81,7 +96,10 @@
     "superficie": 1752.4,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Antonio de Vea, último gobernador realista que resistió en el fuerte hasta 1826",
+    "hecho": "Último bastión español en Chile, se rindió el 19 de enero de 1826, dos años después de Ayacucho",
+    "dato_curioso": "Fue capital de Chiloé hasta 1982 y punto de partida de la colonización de la Patagonia"
   },
   {
     "code": "04103",
@@ -95,7 +113,10 @@
     "superficie": 310,
     "regionShow": "Coquimbo",
     "provinciaShow": "Elqui",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "La Virgen del Rosario de Andacollo, patrona venerada desde el siglo XVII",
+    "hecho": "Su santuario mariano es el segundo más importante de Chile, atrayendo miles de peregrinos anualmente",
+    "dato_curioso": "La Fiesta Grande de Andacollo cada diciembre reúne más de 150.000 fieles y danzantes religiosos"
   },
   {
     "code": "09201",
@@ -109,7 +130,10 @@
     "superficie": 1194.4,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia fundó el fuerte original en 1553, destruido por mapuches meses después",
+    "hecho": "Fue fundada y destruida siete veces durante la guerra de Arauco entre 1553 y 1862",
+    "dato_curioso": "Su nombre proviene del mapudungún 'ankol', un ave rapaz sagrada para el pueblo mapuche"
   },
   {
     "code": "12202",
@@ -123,7 +147,10 @@
     "superficie": 1250257.6,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Antártica Chilena",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gabriel González Videla, presidente chileno que visitó la Antártica en 1948",
+    "hecho": "La comuna antártica chilena fue creada en 1961, afirmando soberanía en el continente blanco",
+    "dato_curioso": "Es la comuna más grande de Chile con 1.250.000 km², pero sin población permanente civil"
   },
   {
     "code": "02101",
@@ -137,7 +164,10 @@
     "superficie": 30718.1,
     "regionShow": "Antofagasta",
     "provinciaShow": "Antofagasta",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "José Santos Ossa, descubridor del salitre en Salar del Carmen en 1866",
+    "hecho": "Fue territorio boliviano hasta 1879, cuando Chile la ocupó al inicio de la Guerra del Pacífico",
+    "dato_curioso": "Es una de las ciudades más secas del mundo, con sectores sin lluvia desde hace décadas"
   },
   {
     "code": "08302",
@@ -151,7 +181,10 @@
     "superficie": 1884.1,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins combatió en la batalla de El Roble cerca de Antuco en 1813",
+    "hecho": "Su fuerte fue escenario de la batalla de Antuco en 1820 durante la guerra de Independencia",
+    "dato_curioso": "El volcán Antuco ha tenido más de 50 erupciones registradas, siendo uno de los más activos"
   },
   {
     "code": "08202",
@@ -165,7 +198,10 @@
     "superficie": 9561,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Caupolicán, toqui mapuche que defendió Arauco contra los conquistadores españoles",
+    "hecho": "Fue epicentro de la guerra de Arauco, conflicto que duró más de 300 años",
+    "dato_curioso": "Alonso de Ercilla inmortalizó la zona en 'La Araucana', primer poema épico americano publicado"
   },
   {
     "code": "15101",
@@ -179,7 +215,10 @@
     "superficie": 4799.4,
     "regionShow": "Arica y Parinacota",
     "provinciaShow": "Arica",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Carlos Condell, comandante naval que participó en la captura de Arica en 1880",
+    "hecho": "El asalto al Morro de Arica el 7 de junio de 1880 duró solo 55 minutos",
+    "dato_curioso": "Es la ciudad más al norte de Chile y conocida como 'la ciudad de la eterna primavera'"
   },
   {
     "code": "11201",
@@ -193,7 +232,10 @@
     "superficie": 29796.4,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Aysén",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Francisco Hudson, pionero colonizador de la región a principios del siglo XX",
+    "hecho": "Fundada en 1928 como puerto fluvial, fue accesible solo por mar hasta 1988",
+    "dato_curioso": "Es la capital regional más pequeña de Chile en población, con menos de 25.000 habitantes"
   },
   {
     "code": "13402",
@@ -207,7 +249,10 @@
     "superficie": 214,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Maipo",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Miguel Carrera tuvo propiedades en Buin durante la época de la Independencia",
+    "hecho": "Su nombre conmemora la batalla de Buin en Perú durante las guerras de independencia sudamericanas",
+    "dato_curioso": "Es la capital nacional de la uva de mesa, exportando millones de cajas anualmente"
   },
   {
     "code": "16102",
@@ -221,7 +266,10 @@
     "superficie": 4254,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Manuel Bulnes Prieto, presidente chileno que da nombre a la comuna",
+    "hecho": "Fundada en 1859 y nombrada en honor al presidente vencedor de la batalla de Yungay",
+    "dato_curioso": "Es conocida como la capital del tomate en Chile, con importante producción agrícola industrial"
   },
   {
     "code": "05402",
@@ -235,7 +283,10 @@
     "superficie": 1455,
     "regionShow": "Valparaíso",
     "provinciaShow": "Petorca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Cabildo, líder indígena local durante la conquista española del siglo XVI",
+    "hecho": "Fue asiento de encomiendas coloniales desde el siglo XVII en el valle de Petorca",
+    "dato_curioso": "Su economía se basa en la palta Hass, siendo uno de los principales productores nacionales"
   },
   {
     "code": "12201",
@@ -249,7 +300,10 @@
     "superficie": 15578.7,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Antártica Chilena",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Willem Schouten, navegante holandés que descubrió el Cabo de Hornos en 1616",
+    "hecho": "Puerto Williams, su capital, es la ciudad más austral del mundo habitada permanentemente",
+    "dato_curioso": "Comprende islas del archipiélago donde habita el pueblo yagán, con menos de 10 hablantes nativos"
   },
   {
     "code": "08303",
@@ -263,7 +317,10 @@
     "superficie": 6398,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Ambrosio O'Higgins estableció un fuerte en Cabrero durante las guerras fronterizas del siglo XVIII",
+    "hecho": "Fundada en 1850 como fuerte militar en la frontera mapuche del río Laja",
+    "dato_curioso": "Es la comuna con más puentes per cápita de Chile debido a los ríos Laja y Biobío"
   },
   {
     "code": "02201",
@@ -277,7 +334,10 @@
     "superficie": 15596.9,
     "regionShow": "Antofagasta",
     "provinciaShow": "El Loa",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Eduardo Abaroa, ingeniero boliviano que defendió Calama en 1879 hasta su muerte",
+    "hecho": "La batalla de Calama el 23 de marzo de 1879 marcó el primer combate terrestre de la Guerra del Pacífico",
+    "dato_curioso": "Es el punto de partida para visitar Chuquicamata, la mina de cobre a tajo abierto más grande del mundo"
   },
   {
     "code": "10102",
@@ -291,7 +351,10 @@
     "superficie": 5908,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia visitó el territorio en 1552 durante su expedición al sur",
+    "hecho": "Fundada en 1603, fue importante plaza militar española en el archipiélago de Chiloé",
+    "dato_curioso": "Su economía se basa en la salmonicultura y el cultivo de choritos, siendo líder nacional en mitilicultura"
   },
   {
     "code": "03102",
@@ -305,7 +368,10 @@
     "superficie": 4666.6,
     "regionShow": "Atacama",
     "provinciaShow": "Copiapó",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "William Wheelwright, empresario que construyó el primer ferrocarril de Chile en Caldera en 1851",
+    "hecho": "El ferrocarril Caldera-Copiapó inaugurado en 1851 fue el primero de Sudamérica",
+    "dato_curioso": "Su estación ferroviaria de 1850 es monumento nacional y una de las más antiguas de América"
   },
   {
     "code": "05502",
@@ -319,7 +385,10 @@
     "superficie": 605,
     "regionShow": "Valparaíso",
     "provinciaShow": "Quillota",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Arturo Prat estudió en el Liceo de La Calera durante su juventud",
+    "hecho": "Fundada en 1845, fue centro ferroviario clave conectando Valparaíso con Santiago y el norte",
+    "dato_curioso": "Su nombre proviene de las canteras de cal explotadas desde la época colonial para construcción"
   },
   {
     "code": "13403",
@@ -333,7 +402,10 @@
     "superficie": 733,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Maipo",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Juan Agustín Alcalde, terrateniente colonial que poseía haciendas en la zona",
+    "hecho": "Fue parte de la Hacienda Tango, extensa propiedad agrícola colonial del valle del Maipo",
+    "dato_curioso": "Alberga importantes viñedos y bodegas, siendo parte de la ruta del vino del valle del Maipo"
   },
   {
     "code": "05302",
@@ -347,7 +419,10 @@
     "superficie": 3217,
     "regionShow": "Valparaíso",
     "provinciaShow": "Los Andes",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ignacio Domeyko realizó estudios geológicos en el valle de Aconcagua incluyendo Calle Larga",
+    "hecho": "Fundada en 1872, su nombre proviene del largo camino colonial que atravesaba el valle",
+    "dato_curioso": "Es gran productora de frutas de exportación, especialmente nectarines y duraznos para mercados asiáticos"
   },
   {
     "code": "15102",
@@ -361,7 +436,10 @@
     "superficie": 3927,
     "regionShow": "Arica y Parinacota",
     "provinciaShow": "Arica",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Padre Luis Beltrán, evangelizador que recorrió los valles precordilleranos aymaras en el siglo XVII",
+    "hecho": "El valle de Camarones ha sido habitado por culturas aymara por más de 10.000 años",
+    "dato_curioso": "Alberga geoglifos y arte rupestre de más de 3.000 años de antigüedad en sus quebradas"
   },
   {
     "code": "01402",
@@ -375,7 +453,10 @@
     "superficie": 2200.2,
     "regionShow": "Tarapacá",
     "provinciaShow": "Tamarugal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Camiña, líder aymara que resistió la conquista inca y luego española",
+    "hecho": "Fue importante tambo inca en la ruta entre Cusco y Chile antes de la conquista española",
+    "dato_curioso": "Su oasis precordillerano produce mangos en pleno desierto gracias a microclimas únicos a 2.400 msnm"
   },
   {
     "code": "04202",
@@ -389,7 +470,10 @@
     "superficie": 2196.6,
     "regionShow": "Coquimbo",
     "provinciaShow": "Choapa",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gabriela Mistral visitó escuelas rurales de Canela durante su labor pedagógica en la región",
+    "hecho": "Fundada en 1891, fue zona de explotación minera de cobre y oro durante el siglo XIX",
+    "dato_curioso": "Alberga el parque eólico Canela, uno de los primeros proyectos de energía renovable de Chile"
   },
   {
     "code": "08203",
@@ -403,7 +487,10 @@
     "superficie": 1089.2,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lautaro nació cerca de Cañete según tradiciones, líder mapuche del siglo XVI",
+    "hecho": "El fuerte Tucapel, donde murió Pedro de Valdivia en 1553, estaba en territorio de Cañete",
+    "dato_curioso": "Es la capital de la provincia de Arauco y guarda importante patrimonio de la cultura mapuche-lafkenche"
   },
   {
     "code": "09102",
@@ -417,7 +504,10 @@
     "superficie": 1340.6,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Padre Sigifredo Freinademetz, misionero alemán que trabajó entre los mapuche en Carahue en el siglo XIX",
+    "hecho": "Fundada como Imperial Bajo en 1895, renombrada Carahue en 1900 por su nombre mapuche original",
+    "dato_curioso": "Está ubicada en el sitio de La Imperial, ciudad española destruida por mapuches en 1600"
   },
   {
     "code": "05603",
@@ -431,7 +521,10 @@
     "superficie": 246,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Antonio",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Vicente Huidobro, poeta vanguardista chileno, vivió y escribió en Cartagena durante los años 30",
+    "hecho": "Fundada como balneario en 1897, fue refugio de intelectuales y artistas chilenos del siglo XX",
+    "dato_curioso": "El museo Casa de Vicente Huidobro conserva la residencia donde el poeta vivió sus últimos años"
   },
   {
     "code": "05102",
@@ -445,7 +538,10 @@
     "superficie": 953,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Francisco Vergara, fundador de Viña del Mar, tenía propiedades en el valle de Casablanca",
+    "hecho": "Fundada en 1753, fue estación de descanso en el camino colonial entre Santiago y Valparaíso",
+    "dato_curioso": "Su valle produce vinos blancos reconocidos mundialmente gracias a la influencia del océano Pacífico"
   },
   {
     "code": "10201",
@@ -459,7 +555,10 @@
     "superficie": 4725,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Fray Juan de Mancilla, misionero franciscano que evangelizó Chiloé desde Castro en el siglo XVII",
+    "hecho": "Fundada en 1567, es la tercera ciudad más antigua de Chile aún habitada",
+    "dato_curioso": "Sus palafitos coloridos sobre pilotes son íconos arquitectónicos declarados Patrimonio de la Humanidad por UNESCO"
   },
   {
     "code": "05702",
@@ -473,7 +572,10 @@
     "superficie": 3616,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Felipe de Aconcagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins pasó por Catemu durante campañas militares de la Independencia",
+    "hecho": "Fundada en 1891, fue importante estación ferroviaria en la ruta trasandina a Argentina",
+    "dato_curioso": "Su nombre proviene del mapudungún 'cati-mü', que significa 'cortar agua', por las acequias coloniales"
   },
   {
     "code": "07201",
@@ -487,7 +589,10 @@
     "superficie": 2216,
     "regionShow": "Maule",
     "provinciaShow": "Cauquenes",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera se refugió brevemente en Cauquenes durante las luchas por la Independencia",
+    "hecho": "Fundada en 1742, sufrió destrucción total en el terremoto de 1835 descrito por Charles Darwin",
+    "dato_curioso": "Es famosa por su vino Pipeño tradicional y la cerámica artesanal de Las Lomas de Cauquenes"
   },
   {
     "code": "13102",
@@ -501,7 +606,10 @@
     "superficie": 21,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Arturo Merino Benítez, fundador de la Fuerza Aérea, da nombre al aeropuerto ubicado en la comuna",
+    "hecho": "El primer aeropuerto de Chile, Los Cerrillos, se inauguró en 1929 y operó hasta 1980",
+    "dato_curioso": "En 1913 fue escenario del primer vuelo motorizado en Chile por el aviador César Copetta"
   },
   {
     "code": "13103",
@@ -515,7 +623,10 @@
     "superficie": 11,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Víctor Jara vivió sus últimos años en Cerro Navia antes del golpe de Estado de 1973",
+    "hecho": "Creada como comuna en 1981, separándose de Barrancas, alberga población de origen rural migrada",
+    "dato_curioso": "Su nombre proviene del cerro Navia, elevación natural visible desde toda la zona poniente de Santiago"
   },
   {
     "code": "10401",
@@ -529,7 +640,10 @@
     "superficie": 8470.5,
     "regionShow": "Los Lagos",
     "provinciaShow": "Palena",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ricardo Donoso, pescador que alertó a la población durante la erupción volcánica de 2008",
+    "hecho": "El volcán Chaitén erupcionó el 2 de mayo de 2008 tras 9.000 años de inactividad, evacuando toda la ciudad",
+    "dato_curioso": "La erupción sepultó gran parte del pueblo bajo ceniza y lodo, siendo reconstruido parcialmente después"
   },
   {
     "code": "03201",
@@ -543,7 +657,10 @@
     "superficie": 5772,
     "regionShow": "Atacama",
     "provinciaShow": "Chañaral",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Juana Ross de Edwards, filántropa que financió obras públicas en Chañaral a inicios del siglo XX",
+    "hecho": "Fundada en 1833 como puerto minero, exportaba cobre de minas de El Salado y Potrerillos",
+    "dato_curioso": "Sus playas están contaminadas con relaves mineros depositados por décadas desde el río Salado al mar"
   },
   {
     "code": "07202",
@@ -557,7 +674,10 @@
     "superficie": 530,
     "regionShow": "Maule",
     "provinciaShow": "Cauquenes",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Eusebio Lillo, autor de la letra del himno nacional chileno, nació en Chanco en 1826",
+    "hecho": "Fundada en 1828, fue reconstruida tras el tsunami del terremoto de 1835 que destruyó el pueblo original",
+    "dato_curioso": "Es conocida por su queso artesanal de campo, considerado uno de los mejores de Chile"
   },
   {
     "code": "06302",
@@ -571,7 +691,10 @@
     "superficie": 503,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera tenía vínculos familiares con haciendas de Chepica durante la Colonia",
+    "hecho": "Fundada en 1844, fue importante zona agrícola y ganadera del valle de Colchagua desde tiempos coloniales",
+    "dato_curioso": "Su nombre proviene del mapudungún 'chepüd', planta nativa usada tradicionalmente para teñir textiles"
   },
   {
     "code": "08103",
@@ -585,7 +708,10 @@
     "superficie": 715,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Alejandro Sepúlveda, fundador de la fábrica de paños Bellavista-Tomé que impulsó Chiguayante",
+    "hecho": "Creada como comuna en 1996, su desarrollo está ligado a la industria textil desde principios del siglo XX",
+    "dato_curioso": "El Salto del Laja, cascada natural de 35 metros, es el principal atractivo turístico de la comuna"
   },
   {
     "code": "11401",
@@ -599,7 +725,10 @@
     "superficie": 5737.1,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "General Carrera",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Juan Domingo Perón se refugió brevemente en Chile Chico durante su exilio en los años 50",
+    "hecho": "Fundada en 1909 por colonos chilenos y argentinos, fue zona disputada fronteriza hasta 1991",
+    "dato_curioso": "Su microclima único permite cultivar cerezas de exportación en medio de la estepa patagónica"
   },
   {
     "code": "16101",
@@ -613,7 +742,10 @@
     "superficie": 5112,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Bernardo O'Higgins, padre de la patria chilena, nació en Chillán en 1778",
+    "hecho": "Destruida completamente por el terremoto de enero de 1939, fue reconstruida con ayuda internacional",
+    "dato_curioso": "Su mercado municipal es famoso por longanizas artesanales y cerámica de Quinchamalí declarada patrimonio inmaterial"
   },
   {
     "code": "16103",
@@ -627,7 +759,10 @@
     "superficie": 2918,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ambrosio O'Higgins, virrey del Perú y padre de Bernardo, administró tierras en Chillán Viejo",
+    "hecho": "Fue el sitio original de Chillán hasta el terremoto de 1835, cuando la ciudad se trasladó",
+    "dato_curioso": "Conserva la Escuela México, construida con ayuda mexicana tras el terremoto de 1939, con murales de Siqueiros"
   },
   {
     "code": "06303",
@@ -641,7 +776,10 @@
     "superficie": 498,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "René Schneider, comandante en jefe del Ejército asesinado en 1970, nació en Chimbarongo",
+    "hecho": "Fundada en 1845, ha sido centro artesanal de cestería de mimbre desde el siglo XIX",
+    "dato_curioso": "Es la capital nacional del mimbre, con más de 500 artesanos produciendo cestos y muebles tradicionales"
   },
   {
     "code": "09121",
@@ -655,7 +793,10 @@
     "superficie": 4279,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Lonko Manuel Aburto Panguilef, líder mapuche y fundador de organizaciones indígenas en los años 20",
+    "hecho": "Fue reducción mapuche tras la ocupación de la Araucanía, conservando alta población indígena actual",
+    "dato_curioso": "Más del 80% de su población es mapuche, siendo una de las comunas con mayor porcentaje indígena de Chile"
   },
   {
     "code": "10203",
@@ -669,7 +810,10 @@
     "superficie": 1362.1,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Padre Melchor Martínez, misionero jesuita que describió Chiloé en sus crónicas del siglo XVIII",
+    "hecho": "Fundada en 1767, fue importante puerto maderero y centro de construcción naval en madera nativa",
+    "dato_curioso": "Llamada 'ciudad de los tres pisos', sus casas palafito coloridas escalan las laderas hasta la iglesia patrimonial"
   },
   {
     "code": "11202",
@@ -683,7 +827,10 @@
     "superficie": 16093,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Aysén",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Hans Steffen, geógrafo alemán que exploró y cartografió la zona del río Cisnes en 1896",
+    "hecho": "Fundada en 1929 por colonos chilenos y europeos en la remota Patagonia verde aysenina",
+    "dato_curioso": "Su aislamiento geográfico hizo que hasta los años 80 fuera más accesible desde Argentina que desde Chile"
   },
   {
     "code": "16202",
@@ -697,7 +844,10 @@
     "superficie": 5703,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Cobquecura, líder mapuche-lavkenche que dio nombre a la zona en tiempos prehispánicos",
+    "hecho": "Fundada en 1575, fue destruida por mapuches en 1655 y refundada posteriormente en su ubicación actual",
+    "dato_curioso": "Alberga las Iglesias de Piedra, formaciones rocosas costeras esculpidas naturalmente por el mar y viento"
   },
   {
     "code": "10103",
@@ -711,7 +861,10 @@
     "superficie": 3910.8,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Exploradores alemanes del siglo XIX que colonizaron el valle",
+    "hecho": "Fue territorio de colonización alemana tardía en la década de 1850",
+    "dato_curioso": "Alberga el Valle de Cochamó, conocido como el Yosemite chileno por sus paredes de granito"
   },
   {
     "code": "11301",
@@ -725,7 +878,10 @@
     "superficie": 8599.5,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Capitán Prat",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lord Thomas Cochrane, almirante británico héroe de la independencia chilena",
+    "hecho": "Fundada en 1954 como parte del plan de colonización de Aysén",
+    "dato_curioso": "Es la comuna más austral de la Región de Aysén y puerta de entrada a Caleta Tortel"
   },
   {
     "code": "06102",
@@ -739,7 +895,10 @@
     "superficie": 287,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Cacique Codegua, líder mapuche de la zona en época precolombina",
+    "hecho": "Su nombre proviene del mapudungun 'ko' (agua) y 'tregua' (perro)",
+    "dato_curioso": "Fue escenario de la Batalla de Codegua entre realistas y patriotas en 1814"
   },
   {
     "code": "16203",
@@ -753,7 +912,10 @@
     "superficie": 3423,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lonko Coelemu, cacique mapuche que dio nombre al territorio",
+    "hecho": "Fundada en 1835, su nombre significa 'lugar de coihues' en mapudungun",
+    "dato_curioso": "Es la capital provincial de Itata, famosa por su producción vitivinícola tradicional"
   },
   {
     "code": "11101",
@@ -767,7 +929,10 @@
     "superficie": 7290.2,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Coyhaique",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Antonio Marchant, pionero colonizador y fundador de la ciudad en 1929",
+    "hecho": "Capital regional de Aysén, fundada oficialmente en 1929 durante el proceso de colonización",
+    "dato_curioso": "Tiene un diseño urbano único con cinco calles que convergen en un pentágono central"
   },
   {
     "code": "16302",
@@ -781,7 +946,10 @@
     "superficie": 1776.6,
     "regionShow": "Ñuble",
     "provinciaShow": "Punilla",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Familias colonizadoras de la zona del Itata en el siglo XVIII",
+    "hecho": "Su nombre significa 'agua de coihue' en mapudungun por los bosques nativos",
+    "dato_curioso": "Fue un importante centro de producción triguera durante la época colonial"
   },
   {
     "code": "06103",
@@ -795,7 +963,10 @@
     "superficie": 98,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Coinco, líder picunche de la zona central precolombina",
+    "hecho": "Su nombre proviene del mapudungun 'co' (agua) e 'inco' (lugar donde se moja)",
+    "dato_curioso": "Posee importantes petroglifos y sitios arqueológicos de la cultura aconcagua"
   },
   {
     "code": "07402",
@@ -809,7 +980,10 @@
     "superficie": 2899.9,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia atravesó esta zona en su camino al sur en 1546",
+    "hecho": "Alberga el Embalse Colbún, inaugurado en 1985 para generación hidroeléctrica",
+    "dato_curioso": "Su nombre proviene del mapudungun 'kol' (colorado) y 'bun' (abundante)"
   },
   {
     "code": "01403",
@@ -823,7 +997,10 @@
     "superficie": 4015.6,
     "regionShow": "Tarapacá",
     "provinciaShow": "Tamarugal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Comunidades aymaras ancestrales que habitan la zona desde tiempos prehispánicos",
+    "hecho": "Importante paso fronterizo con Bolivia, ubicado a 3,700 metros sobre el nivel del mar",
+    "dato_curioso": "Es uno de los poblados permanentes más altos de Chile"
   },
   {
     "code": "13301",
@@ -837,7 +1014,10 @@
     "superficie": 9712,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Chacabuco",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Miguel Carrera tuvo propiedades en la zona durante la independencia",
+    "hecho": "Fundada en 1796, fue escenario de la Batalla de Colina en 1817",
+    "dato_curioso": "Alberga el Aeropuerto Internacional Arturo Merino Benítez desde 1967"
   },
   {
     "code": "09202",
@@ -851,7 +1031,10 @@
     "superficie": 1295.9,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Coronel Gregorio Urrutia, militar chileno que fundó el fuerte en 1867",
+    "hecho": "Fundada como fuerte militar en 1867 durante la Pacificación de la Araucanía",
+    "dato_curioso": "Su nombre significa 'cerro colorado' en mapudungun por su tierra arcillosa característica"
   },
   {
     "code": "06104",
@@ -865,7 +1048,10 @@
     "superficie": 225,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Familias colonas españolas del valle de Cachapoal en el siglo XVII",
+    "hecho": "Su nombre proviene del mapudungun 'coltau' (pato) y 'co' (agua)",
+    "dato_curioso": "Fue una importante hacienda colonial productora de trigo y ganado"
   },
   {
     "code": "04302",
@@ -879,7 +1065,10 @@
     "superficie": 2257.5,
     "regionShow": "Coquimbo",
     "provinciaShow": "Limarí",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Combarbalá, líder diaguita de la región precolombina",
+    "hecho": "Fundada en 1789, es famosa por sus minas de combarbalita, piedra semipreciosa única",
+    "dato_curioso": "La combarbalita es una roca ornamental que solo se encuentra en esta zona"
   },
   {
     "code": "08101",
@@ -893,7 +1082,10 @@
     "superficie": 2216,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia, conquistador español que fundó la ciudad en 1550",
+    "hecho": "Fundada en 1550, fue capital de Chile durante la Patria Vieja (1810-1814)",
+    "dato_curioso": "Ha sido destruida y reconstruida más de 10 veces por terremotos y tsunamis"
   },
   {
     "code": "13104",
@@ -907,7 +1099,10 @@
     "superficie": 107,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Familias obreras que poblaron la zona a inicios del siglo XX",
+    "hecho": "Creada como comuna en 1981, su nombre proviene del mapudungun 'conchali' (agua entre piedras)",
+    "dato_curioso": "Alberga el Cementerio General de Santiago desde 1821"
   },
   {
     "code": "05103",
@@ -921,7 +1116,10 @@
     "superficie": 76,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia desembarcó cerca de estas costas en 1541",
+    "hecho": "Su nombre significa 'agua agua' en mapudungun por la confluencia de ríos",
+    "dato_curioso": "Posee las famosas Dunas de Concón, formaciones de arena junto al mar"
   },
   {
     "code": "07102",
@@ -935,7 +1133,10 @@
     "superficie": 1344,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ambrosio O'Higgins ordenó su fundación en 1794 como puerto maulino",
+    "hecho": "Fundada en 1794, renombrada Constitución en 1828 en honor a la Carta Fundamental",
+    "dato_curioso": "La Piedra de la Iglesia es una formación rocosa icónica en su costa"
   },
   {
     "code": "08204",
@@ -949,7 +1150,10 @@
     "superficie": 6388,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos suizos y alemanes que llegaron a la zona en 1884",
+    "hecho": "Fundada en 1884 por inmigrantes europeos como proyecto de colonización",
+    "dato_curioso": "Conserva el Fuerte Contulmo construido durante la Pacificación de la Araucanía"
   },
   {
     "code": "03101",
@@ -963,7 +1167,10 @@
     "superficie": 16681.3,
     "regionShow": "Atacama",
     "provinciaShow": "Copiapó",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Juan Godoy, cateador que descubrió el mineral de plata de Chañarcillo en 1832",
+    "hecho": "Fundada en 1744, fue el punto inicial del primer ferrocarril de Sudamérica en 1851",
+    "dato_curioso": "El descubrimiento de Chañarcillo inició el auge minero que transformó Chile en el siglo XIX"
   },
   {
     "code": "04102",
@@ -977,7 +1184,10 @@
     "superficie": 1429,
     "regionShow": "Coquimbo",
     "provinciaShow": "Elqui",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Francisco de Aguirre, conquistador español que fundó La Serena-Coquimbo en 1544",
+    "hecho": "Fundada en 1879 como puerto de La Serena, hoy es ciudad independiente",
+    "dato_curioso": "La Cruz del Tercer Milenio en el cerro La Pampilla mide 93 metros de altura"
   },
   {
     "code": "08102",
@@ -991,7 +1201,10 @@
     "superficie": 2794,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia atravesó esta bahía en su expedición al sur en 1550",
+    "hecho": "Fundada en 1851, fue el centro carbonífero más importante de Chile hasta 1990",
+    "dato_curioso": "Su nombre honra al coronel Jorge de Urrejola, propietario de tierras en 1851"
   },
   {
     "code": "14102",
@@ -1005,7 +1218,10 @@
     "superficie": 767,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lord Thomas Cochrane capturó los fuertes españoles de Corral en 1820",
+    "hecho": "Fundada en 1645, tiene el sistema de fortificaciones españolas más completo de América",
+    "dato_curioso": "Los Fuertes de Corral resistieron ataques de piratas holandeses e ingleses durante siglos"
   },
   {
     "code": "09103",
@@ -1019,7 +1235,10 @@
     "superficie": 1906.5,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Coronel Gregorio Urrutia fundó el fuerte militar en 1882",
+    "hecho": "Fundada en 1882 durante la Pacificación de la Araucanía como fuerte militar",
+    "dato_curioso": "Su nombre significa 'agua que surge de la tierra' en mapudungun"
   },
   {
     "code": "09203",
@@ -1033,7 +1252,10 @@
     "superficie": 1664,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Coronel José Manuel Pinto fundó el fuerte en 1882",
+    "hecho": "Fundada en 1882, su nombre significa 'piedra de reunion' en mapudungun",
+    "dato_curioso": "Es la puerta de acceso al Parque Nacional Conguillío y la Reserva Malalcahuello"
   },
   {
     "code": "13503",
@@ -1047,7 +1269,10 @@
     "superficie": 693,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Melipilla",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Diego de Almagro atravesó el valle en su expedición a Chile en 1536",
+    "hecho": "Su nombre proviene del mapudungun 'cura' (piedra) y 'cavi' (fiesta o reunión)",
+    "dato_curioso": "Fue un importante tambo inca en el Camino Real entre Santiago y Valparaíso"
   },
   {
     "code": "10204",
@@ -1061,7 +1286,10 @@
     "superficie": 80,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Francisco Vélez, encomendero español del siglo XVI que dio nombre al lugar",
+    "hecho": "Fundada en 1660, es una de las comunas más antiguas de Chiloé",
+    "dato_curioso": "Conserva más de 30 palafitos históricos en su costanera sobre el mar"
   },
   {
     "code": "08205",
@@ -1075,7 +1303,10 @@
     "superficie": 9943,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Mineros del carbón que llegaron masivamente a inicios del siglo XX",
+    "hecho": "Fundada en 1885, fue uno de los centros carboníferos más importantes del país",
+    "dato_curioso": "Su nombre significa 'piedra caída al agua' en mapudungun"
   },
   {
     "code": "09104",
@@ -1089,7 +1320,10 @@
     "superficie": 1170.7,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Comunidades mapuche-pehuenche que habitan la zona ancestralmente",
+    "hecho": "Su nombre significa 'lugar de piedras' en mapudungun por su geografía volcánica",
+    "dato_curioso": "Es la puerta de entrada chilena al paso fronterizo Mamuil Malal hacia Argentina"
   },
   {
     "code": "07103",
@@ -1103,7 +1337,10 @@
     "superficie": 1073.8,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Curepto, líder mapuche de la zona costera del Maule",
+    "hecho": "Fundada en 1831, su nombre significa 'piedra negra' en mapudungun",
+    "dato_curioso": "Posee extensas playas salvajes poco conocidas en la desembocadura del río Mataquito"
   },
   {
     "code": "07301",
@@ -1117,7 +1354,10 @@
     "superficie": 1328,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Manso de Velasco, gobernador que fundó la ciudad en 1743",
+    "hecho": "Fundada en 1743, su nombre significa 'agua negra' en mapudungun",
+    "dato_curioso": "Es la capital mundial de la tonada y cuna del folclore huaso chileno"
   },
   {
     "code": "10205",
@@ -1131,7 +1371,10 @@
     "superficie": 1239.4,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Misioneros jesuitas que establecieron misiones en Chiloé en el siglo XVII",
+    "hecho": "Su iglesia Nuestra Señora de los Dolores es Patrimonio de la Humanidad UNESCO desde 2000",
+    "dato_curioso": "Su feria artesanal es la más importante de Chiloé, famosa por lanas y tejidos"
   },
   {
     "code": "03202",
@@ -1145,7 +1388,10 @@
     "superficie": 18664,
     "regionShow": "Atacama",
     "provinciaShow": "Chañaral",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Diego de Almagro, conquistador español que atravesó la zona en 1536",
+    "hecho": "Fundada en 1958 como campamento minero, nombrada en honor al conquistador español",
+    "dato_curioso": "Es una de las comunas más jóvenes de Chile, creada en el siglo XX"
   },
   {
     "code": "06105",
@@ -1159,7 +1405,10 @@
     "superficie": 78,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Doñihue, líder picunche de la zona del Cachapoal",
+    "hecho": "Su nombre proviene del mapudungun 'doñi' (señora) y 'hue' (lugar)",
+    "dato_curioso": "Fue un importante asentamiento de la cultura aconcagua prehispánica"
   },
   {
     "code": "13105",
@@ -1173,7 +1422,10 @@
     "superficie": 142,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Familias campesinas que se establecieron en haciendas del siglo XIX",
+    "hecho": "Creada como comuna en 1981, debe su nombre a los bosques de álamos",
+    "dato_curioso": "Alberga el Centro de Justicia de Santiago, el más grande de Chile"
   },
   {
     "code": "16104",
@@ -1187,7 +1439,10 @@
     "superficie": 6643,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos de la zona del Itata que fundaron la villa en 1861",
+    "hecho": "Fundada en 1861, nombrada en honor a la Virgen del Carmen",
+    "dato_curioso": "Es una zona productora de vinos tradicionales de la cepa país"
   },
   {
     "code": "13602",
@@ -1201,7 +1456,10 @@
     "superficie": 118,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Talagante",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Familias hacendadas que cultivaron la zona desde el período colonial",
+    "hecho": "Creada como comuna en 1891, su nombre alude a los montes de la zona",
+    "dato_curioso": "Fue escenario de la Batalla de El Monte en 1827 durante la guerra civil"
   },
   {
     "code": "05604",
@@ -1215,7 +1473,10 @@
     "superficie": 51,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Antonio",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Veraneantes santiaguinos que desarrollaron el balneario a inicios del siglo XX",
+    "hecho": "Fundada como balneario en 1913, su nombre proviene del marisco quisco",
+    "dato_curioso": "La Isla Negra de Pablo Neruda está ubicada en esta comuna"
   },
   {
     "code": "05605",
@@ -1229,7 +1490,10 @@
     "superficie": 99,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Antonio",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Familias pescadoras que habitaban la caleta desde el siglo XIX",
+    "hecho": "Desarrollada como balneario en el siglo XX, su nombre proviene del árbol tabo",
+    "dato_curioso": "Posee petroglifos en Piedra del Tabo con más de 1000 años de antigüedad"
   },
   {
     "code": "07104",
@@ -1243,7 +1507,10 @@
     "superficie": 565,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos españoles que establecieron haciendas en el siglo XVIII",
+    "hecho": "Su nombre alude al empedrado natural del río Maule en la zona",
+    "dato_curioso": "Es famosa por su producción artesanal de queso chanco y productos lácteos"
   },
   {
     "code": "09204",
@@ -1257,7 +1524,10 @@
     "superficie": 4997,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Alonso de Ercilla, poeta español autor de La Araucana",
+    "hecho": "Fundada en 1900, nombrada en honor al poeta de la epopeya mapuche",
+    "dato_curioso": "Está en pleno territorio de la antigua frontera de la Guerra de Arauco"
   },
   {
     "code": "13106",
@@ -1271,7 +1541,10 @@
     "superficie": 15,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ferroviarios que trabajaban en la Estación Central desde 1857",
+    "hecho": "Creada como comuna en 1985, debe su nombre a la Estación Central de trenes",
+    "dato_curioso": "La Estación Central fue inaugurada en 1897 y es monumento histórico nacional"
   },
   {
     "code": "08104",
@@ -1285,7 +1558,10 @@
     "superficie": 6086,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos españoles que establecieron haciendas en el valle del Biobío",
+    "hecho": "Fundada en 1875, su nombre alude a la fertilidad 'florida' de sus tierras",
+    "dato_curioso": "Fue escenario de batallas durante la Guerra de Arauco en el siglo XVII"
   },
   {
     "code": "09105",
@@ -1299,7 +1575,10 @@
     "superficie": 9352,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Ramón Freire, Director Supremo de Chile entre 1823 y 1827",
+    "hecho": "Fundada en 1900, nombrada en honor al prócer de la independencia",
+    "dato_curioso": "Es una zona de alta presencia de comunidades mapuche lafkenche"
   },
   {
     "code": "03303",
@@ -1313,7 +1592,10 @@
     "superficie": 3207.9,
     "regionShow": "Atacama",
     "provinciaShow": "Huasco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Ramón Freire, a quien se nombró la villa fundada en 1850",
+    "hecho": "Fundada en 1850, devastada por el aluvión de 2015 que afectó Atacama",
+    "dato_curioso": "Posee viñedos en pleno desierto de Atacama, una rareza vitícola mundial"
   },
   {
     "code": "10104",
@@ -1327,7 +1609,10 @@
     "superficie": 1278.1,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Fresia, personaje mapuche de La Araucana de Alonso de Ercilla",
+    "hecho": "Fundada en 1891, nombrada en honor a la heroína mapuche literaria",
+    "dato_curioso": "Es una zona de producción lechera intensiva y de papas chilotas"
   },
   {
     "code": "10105",
@@ -1341,7 +1626,10 @@
     "superficie": 8314,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes que llegaron a partir de 1856 al lago Llanquihue",
+    "hecho": "Fundada en 1856 por colonización alemana, conserva arquitectura bávara característica",
+    "dato_curioso": "Alberga el Teatro del Lago, uno de los centros culturales más importantes del sur"
   },
   {
     "code": "10402",
@@ -1355,7 +1643,10 @@
     "superficie": 1280,
     "regionShow": "Los Lagos",
     "provinciaShow": "Palena",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos argentinos y chilenos que se establecieron a inicios del siglo XX",
+    "hecho": "Su nombre significa 'río grande' en mapudungun por el caudaloso río",
+    "dato_curioso": "El río Futaleufú es considerado uno de los mejores del mundo para rafting"
   },
   {
     "code": "14202",
@@ -1369,7 +1660,10 @@
     "superficie": 2267.5,
     "regionShow": "Los Ríos",
     "provinciaShow": "Ranco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes que llegaron a la zona del lago Ranco en 1890",
+    "hecho": "Fundada en 1908, su nombre significa 'grande humo' en mapudungun",
+    "dato_curioso": "Está ubicada a orillas del lago Ranco, el cuarto lago más grande de Chile"
   },
   {
     "code": "09106",
@@ -1383,7 +1677,10 @@
     "superficie": 5682,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Galvarino, toqui mapuche héroe de la resistencia contra los españoles en 1557",
+    "hecho": "Fundada en 1882, nombrada en honor al guerrero mapuche de manos cortadas",
+    "dato_curioso": "Galvarino luchó en la Batalla de Lagunillas con lanzas atadas a sus muñones"
   },
   {
     "code": "15202",
@@ -1397,7 +1694,10 @@
     "superficie": 2244.4,
     "regionShow": "Arica y Parinacota",
     "provinciaShow": "Parinacota",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "General Pedro Lagos, militar chileno héroe de la Guerra del Pacífico",
+    "hecho": "Fundada en 1905, es la comuna más septentrional de Chile continental",
+    "dato_curioso": "Está a 4,200 metros sobre el nivel del mar, uno de los poblados más altos del país"
   },
   {
     "code": "09107",
@@ -1411,7 +1711,10 @@
     "superficie": 6945,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Andrés Bello López, fundador y colonizador de la zona en el siglo XIX",
+    "hecho": "Fundada en 1897 como colonia de inmigrantes suizos y alemanes en tierras mapuches",
+    "dato_curioso": "Su nombre honra al político chileno Andrés Bello Gorbea, nieto del humanista Andrés Bello"
   },
   {
     "code": "06106",
@@ -1425,7 +1728,10 @@
     "superficie": 113,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins, libertador que acampó en la zona durante la Independencia",
+    "hecho": "Fue escenario de batallas durante la Guerra de Independencia en 1814",
+    "dato_curioso": "Su nombre proviene de los antiguos graneros coloniales que almacenaban trigo de la zona"
   },
   {
     "code": "11203",
@@ -1439,7 +1745,10 @@
     "superficie": 6206,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Aysén",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José de Moraleda, explorador que cartografió el archipiélago en el siglo XVIII",
+    "hecho": "Habitada ancestralmente por el pueblo chono, navegantes canoeros del archipiélago patagónico",
+    "dato_curioso": "Es una de las comunas más aisladas de Chile, accesible solo por mar o aire"
   },
   {
     "code": "05503",
@@ -1453,7 +1762,10 @@
     "superficie": 267,
     "regionShow": "Valparaíso",
     "provinciaShow": "Quillota",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro Aguirre Cerda, presidente de Chile, tenía propiedades agrícolas en la zona",
+    "hecho": "Fundada en 1897 al segregarse de La Calera, en el corazón del valle de Aconcagua",
+    "dato_curioso": "Su nombre significa 'pequeña porción de tierra' en referencia a subdivisiones agrícolas coloniales"
   },
   {
     "code": "10403",
@@ -1467,7 +1779,10 @@
     "superficie": 2787.7,
     "regionShow": "Los Lagos",
     "provinciaShow": "Palena",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Martín Ruiz de Gamboa, conquistador que exploró el estuario de Reloncaví en 1567",
+    "hecho": "Zona habitada por el pueblo huilliche, última frontera sur del Imperio Inca",
+    "dato_curioso": "Su nombre en mapudungun significa 'lugar de hualas', ave acuática típica de la Patagonia"
   },
   {
     "code": "07302",
@@ -1481,7 +1796,10 @@
     "superficie": 629,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Diego Portales, estadista que visitó fundos de la zona en el siglo XIX",
+    "hecho": "Severamente afectada por el terremoto de 2010, con gran destrucción de su patrimonio colonial",
+    "dato_curioso": "Es la capital nacional de la sandía, con festival anual desde 1989"
   },
   {
     "code": "08112",
@@ -1495,7 +1813,10 @@
     "superficie": 535,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia, conquistador que exploró la bahía de Concepción en 1550",
+    "hecho": "Base Naval Talcahuano inaugurada en 1940, principal complejo de la Armada de Chile",
+    "dato_curioso": "Hualpén significa 'lugar de hualas' en mapudungun, referencia a aves del humedal Rocuant-Andalién"
   },
   {
     "code": "08105",
@@ -1509,7 +1830,10 @@
     "superficie": 5305,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Eleuterio Ramírez, héroe de la Guerra del Pacífico nacido en Hualqui en 1837",
+    "hecho": "Destruida completamente por el terremoto y tsunami de 1835 que Charles Darwin documentó",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de hualles', árbol nativo sagrado para el pueblo mapuche"
   },
   {
     "code": "01404",
@@ -1523,7 +1847,10 @@
     "superficie": 10474.6,
     "regionShow": "Tarapacá",
     "provinciaShow": "Tamarugal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Luis Uribe Orrego, explorador que documentó la cultura pampina del norte grande",
+    "hecho": "Vivió el auge salitrero entre 1880-1930 con oficinas como Rosario de Huara",
+    "dato_curioso": "Los geoglifos de Cerro Unita son expresiones artísticas precolombinas de más de 1000 años"
   },
   {
     "code": "03304",
@@ -1537,7 +1864,10 @@
     "superficie": 1601.4,
     "regionShow": "Atacama",
     "provinciaShow": "Huasco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Diego de Almagro, conquistador que pasó por el valle en 1536 rumbo a Chile",
+    "hecho": "Fundada en 1602 como San Bartolomé de Huasco, una de las ciudades más antiguas de Chile",
+    "dato_curioso": "Tiene uno de los puertos más australes del desierto de Atacama, con clima único"
   },
   {
     "code": "13107",
@@ -1551,7 +1881,10 @@
     "superficie": 448,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Inés de Suárez, conquistadora que recibió encomienda de tierras picunches en la zona",
+    "hecho": "Fue territorio de la encomienda colonial de Conchalí hasta el siglo XIX",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de cascadas' por vertientes del río Mapocho"
   },
   {
     "code": "04201",
@@ -1565,7 +1898,10 @@
     "superficie": 2629,
     "regionShow": "Coquimbo",
     "provinciaShow": "Choapa",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Manuel Rodríguez, guerrillero independentista que operó en la zona en 1817",
+    "hecho": "Fundada en 1754 como villa minera en el corazón del Norte Chico",
+    "dato_curioso": "Es la cuna del vals chileno, con compositores como Osmán Pérez Freire"
   },
   {
     "code": "13108",
@@ -1579,7 +1915,10 @@
     "superficie": 7,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Salvador Allende, presidente que vivió parte de su juventud en la comuna",
+    "hecho": "Creada en 1991 segregándose de Conchalí, lleva su nombre por la Quinta Normal",
+    "dato_curioso": "Alberga el Museo Nacional de Historia Natural, fundado en 1830 por Claudio Gay"
   },
   {
     "code": "01101",
@@ -1593,7 +1932,10 @@
     "superficie": 2242.1,
     "regionShow": "Tarapacá",
     "provinciaShow": "Iquique",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Arturo Prat, héroe naval del Combate Naval de Iquique en 1879",
+    "hecho": "Fue ciudad peruana hasta 1883, anexada a Chile tras la Guerra del Pacífico",
+    "dato_curioso": "Tiene la zona franca comercial más antigua de Sudamérica, fundada en 1975"
   },
   {
     "code": "13603",
@@ -1607,7 +1949,10 @@
     "superficie": 189,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Talagante",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Miguel Carrera, prócer que poseyó tierras en el sector colonial de Lonquén",
+    "hecho": "En 1978 se descubrieron en Lonquén 15 cuerpos de detenidos desaparecidos de 1973",
+    "dato_curioso": "Nunca fue realmente una isla, su nombre proviene de estar rodeada por esteros"
   },
   {
     "code": "05201",
@@ -1621,7 +1966,10 @@
     "superficie": 1636,
     "regionShow": "Valparaíso",
     "provinciaShow": "Isla de Pascua",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Hotu Matu'a, primer ariki o rey rapanui que colonizó la isla según tradición oral",
+    "hecho": "Anexada a Chile en 1888 mediante tratado con el ariki Atamu Tekena",
+    "dato_curioso": "Los moai son 887 estatuas monumentales talladas por cultura rapanui entre 1250-1500 d.C."
   },
   {
     "code": "05104",
@@ -1635,7 +1983,10 @@
     "superficie": 1494,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Alexander Selkirk, marinero escocés náufrago que inspiró Robinson Crusoe en 1704",
+    "hecho": "Sirvió como colonia penal chilena entre 1909 y 1930 para presos políticos",
+    "dato_curioso": "Alberga especies endémicas únicas como el picaflor de Juan Fernández y la palma chonta"
   },
   {
     "code": "13109",
@@ -1649,7 +2000,10 @@
     "superficie": 10,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Gabriela Mistral, poetisa que trabajó como profesora en escuelas de la zona",
+    "hecho": "Creada en 1925, fue una de las primeras comunas obreras del Gran Santiago",
+    "dato_curioso": "Su nombre proviene de una antigua cisterna de agua construida en época colonial"
   },
   {
     "code": "05504",
@@ -1663,7 +2017,10 @@
     "superficie": 78,
     "regionShow": "Valparaíso",
     "provinciaShow": "Quillota",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ignacio Carrera Pinto, militar fundador del fuerte que originó el pueblo en 1791",
+    "hecho": "Fundada como fuerte militar en 1791 para proteger el camino real a Valparaíso",
+    "dato_curioso": "Posee el Santuario de la Inmaculada Concepción, importante centro de peregrinación desde 1898"
   },
   {
     "code": "06202",
@@ -1677,7 +2034,10 @@
     "superficie": 435,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cardenal Caro",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins, director supremo que visitó haciendas de la zona en 1821",
+    "hecho": "Fundada en 1840 en tierras del cacique Topocalma, territorio mapuche costero",
+    "dato_curioso": "Es la comuna con menor densidad poblacional de la Región de O'Higgins"
   },
   {
     "code": "13110",
@@ -1691,7 +2051,10 @@
     "superficie": 702,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Raúl Zurita, poeta nacional que creció en la población La Legua",
+    "hecho": "Creada en 1899, vivió explosión demográfica en los años 60 con poblaciones callampas",
+    "dato_curioso": "Es la comuna más poblada de Chile con más de 366,000 habitantes"
   },
   {
     "code": "13111",
@@ -1705,7 +2068,10 @@
     "superficie": 10,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Miguel Enríquez, líder del MIR que vivió en la comuna durante los años 60",
+    "hecho": "Nació como toma de terrenos en 1943, legalizada como comuna en 1981",
+    "dato_curioso": "Su nombre proviene de la Granja Experimental Modelo de la Universidad de Chile de 1924"
   },
   {
     "code": "04104",
@@ -1719,7 +2085,10 @@
     "superficie": 4158.2,
     "regionShow": "Coquimbo",
     "provinciaShow": "Elqui",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gabriel González Videla, presidente nacido en La Serena con vínculos familiares en la zona",
+    "hecho": "En sus costas naufragó el navío español Nuestra Señora de la Luz en 1578",
+    "dato_curioso": "Alberga la Reserva Nacional Pingüino de Humboldt con colonias de pingüinos y lobos marinos"
   },
   {
     "code": "05401",
@@ -1733,7 +2102,10 @@
     "superficie": 1163,
     "regionShow": "Valparaíso",
     "provinciaShow": "Petorca",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Francisco de Aguirre, conquistador que fundó el fuerte de La Ligua en 1540",
+    "hecho": "Fundada oficialmente en 1754 como San Agustín de Talca de La Ligua",
+    "dato_curioso": "Es famosa por sus dulces artesanales, especialmente los tradicionales dulces liguanos desde el siglo XIX"
   },
   {
     "code": "13112",
@@ -1747,7 +2119,10 @@
     "superficie": 306,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Violeta Parra, folclorista que investigó música campesina en sectores rurales de la zona",
+    "hecho": "Creada en 1981 como comuna periférica para relocalizar campamentos del Gran Santiago",
+    "dato_curioso": "Su nombre proviene del fundo colonial La Pintana, propiedad jesuita del siglo XVII"
   },
   {
     "code": "13113",
@@ -1761,7 +2136,10 @@
     "superficie": 23,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Pablo Neruda, poeta que vivió en su casa La Chascona en el límite con la comuna",
+    "hecho": "Creada en 1963 como comuna residencial de clase media en faldeos precordilleranos",
+    "dato_curioso": "Su nombre honra a la reina de España, esposa de Carlos III, por tierras coloniales"
   },
   {
     "code": "04101",
@@ -1775,7 +2153,10 @@
     "superficie": 1892.8,
     "regionShow": "Coquimbo",
     "provinciaShow": "Elqui",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia, conquistador que fundó La Serena en 1544, segunda ciudad de Chile",
+    "hecho": "Destruida por diaguitas en 1549 y refundada en 1552 por Francisco de Aguirre",
+    "dato_curioso": "Es la segunda ciudad más antigua de Chile en funcionamiento continuo después de Santiago"
   },
   {
     "code": "14201",
@@ -1789,7 +2170,10 @@
     "superficie": 2137,
     "regionShow": "Los Ríos",
     "provinciaShow": "Ranco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Vicente Pérez Rosales, colonizador que promovió la inmigración alemana en la zona en 1850",
+    "hecho": "Fundada en 1821 tras la unión de tres villas coloniales: Dallipulli, Catamutún y Tocón",
+    "dato_curioso": "Es conocida como la 'Ciudad de las Rosas' por su tradicional cultivo desde el siglo XIX"
   },
   {
     "code": "14203",
@@ -1803,7 +2187,10 @@
     "superficie": 1763.3,
     "regionShow": "Los Ríos",
     "provinciaShow": "Ranco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cornelio Saavedra, militar que exploró la zona durante la Ocupación de la Araucanía en 1880",
+    "hecho": "Territorio ancestral huilliche, colonizado por alemanes desde 1890 tras pacificación",
+    "dato_curioso": "El lago Ranco es el cuarto lago más grande de Chile con 401 km²"
   },
   {
     "code": "11102",
@@ -1817,7 +2204,10 @@
     "superficie": 5422.3,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Coyhaique",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Hans Steffen, geógrafo alemán que exploró y cartografió la Patagonia en 1893",
+    "hecho": "Colonizada a principios del siglo XX por pioneros chilotes y europeos aislados",
+    "dato_curioso": "Es una de las comunas más lluviosas de Chile con más de 3000 mm anuales"
   },
   {
     "code": "12102",
@@ -1831,7 +2221,10 @@
     "superficie": 3695.6,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Magallanes",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ramón Serrano Montaner, explorador que documentó la fauna patagónica de la zona",
+    "hecho": "Territorio ancestral aónikenk o tehuelches, cazadores de guanacos de la estepa patagónica",
+    "dato_curioso": "La laguna alberga colonias de flamencos chilenos que migran desde Argentina en verano"
   },
   {
     "code": "08304",
@@ -1845,7 +2238,10 @@
     "superficie": 3398,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins, libertador que cruzó el río Laja durante campañas independentistas",
+    "hecho": "Fundada en 1876 tras construcción del puente ferroviario sobre el río Laja",
+    "dato_curioso": "El Salto del Laja, cascada de 35 metros, es uno de los atractivos naturales más visitados"
   },
   {
     "code": "13302",
@@ -1859,7 +2255,10 @@
     "superficie": 452,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Chacabuco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Manuel Blanco Encalada, primer presidente que poseyó tierras en el sector colonial",
+    "hecho": "Fundada en 1744 como parroquia de San Pedro de Lampa en territorio picunche",
+    "dato_curioso": "Alberga el cementerio parque más grande de Sudamérica, el Parque del Recuerdo desde 1968"
   },
   {
     "code": "14103",
@@ -1873,7 +2272,10 @@
     "superficie": 5324,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cornelio Saavedra, militar que fundó el fuerte de Lanco en 1882 durante la Ocupación",
+    "hecho": "Fundada en 1899 como colonia de inmigrantes alemanes y suizos en territorio mapuche",
+    "dato_curioso": "Su nombre mapuche significa 'agua medicinal' por vertientes termales de la zona"
   },
   {
     "code": "06107",
@@ -1887,7 +2289,10 @@
     "superficie": 749,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera, prócer que acampó con tropas en la zona durante guerras civiles",
+    "hecho": "Fundada en 1865 en tierras del cacique Tinguiririca, último lonko del valle",
+    "dato_curioso": "Su nombre proviene de las cabras que pastaban en los cerros durante época colonial"
   },
   {
     "code": "13114",
@@ -1901,7 +2306,10 @@
     "superficie": 99,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Luis de las Condes, encomendero colonial que dio nombre a la zona en el siglo XVI",
+    "hecho": "Creada en 1901 como comuna rural, transformada en centro financiero desde los años 80",
+    "dato_curioso": "Es la comuna con mayor PIB per cápita de Chile y centro del distrito financiero"
   },
   {
     "code": "09108",
@@ -1915,7 +2323,10 @@
     "superficie": 9011,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lautaro, toqui mapuche que lideró la resistencia contra los españoles en el siglo XVI",
+    "hecho": "Fundada en 1881 como fuerte militar durante la Ocupación de la Araucanía",
+    "dato_curioso": "Lleva el nombre del gran estratega mapuche que derrotó a Pedro de Valdivia en 1553"
   },
   {
     "code": "08201",
@@ -1929,7 +2340,10 @@
     "superficie": 5614,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Ambrosio O'Higgins, virrey que ordenó la fundación del fuerte de Lebu en 1766",
+    "hecho": "Primera explotación carbonífera de Chile iniciada en 1857, motor económico de la zona",
+    "dato_curioso": "Su nombre mapuche significa 'río de aguas turbias' por el río Lebu de arenas negras"
   },
   {
     "code": "07303",
@@ -1943,7 +2357,10 @@
     "superficie": 273,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Cacique Licantén, lonko local que resistió la conquista española en el siglo XVI",
+    "hecho": "Fundada en 1844 sobre antiguo pueblo de indios establecido por jesuitas en 1700",
+    "dato_curioso": "Es famosa por sus playas y el lago Vichuquén, destino turístico desde el siglo XIX"
   },
   {
     "code": "05802",
@@ -1957,7 +2374,10 @@
     "superficie": 294,
     "regionShow": "Valparaíso",
     "provinciaShow": "Marga Marga",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Francisco Vergara, fundador de Viña del Mar que construyó ramal ferroviario en 1855",
+    "hecho": "Fundada en 1833 como villa agrícola en el corazón del valle de Marga Marga",
+    "dato_curioso": "Es conocida como la 'Perla del Valle' por su clima mediterráneo y producción frutícola"
   },
   {
     "code": "07401",
@@ -1971,7 +2391,10 @@
     "superficie": 1466,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Miguel Carrera, prócer que proclamó la independencia en la plaza de Linares en 1814",
+    "hecho": "Fundada en 1794 como Villa San Javier de Bella Isla de Linares por Ambrosio O'Higgins",
+    "dato_curioso": "Fue capital provincial y centro neurálgico del comercio entre Santiago y Concepción en el siglo XIX"
   },
   {
     "code": "06203",
@@ -1985,7 +2408,10 @@
     "superficie": 619,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cardenal Caro",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera, prócer que cruzó la zona rumbo al sur durante campañas militares",
+    "hecho": "Fundada en 1899 en tierras del cacique Topocalma, último reducto mapuche costero de O'Higgins",
+    "dato_curioso": "Su nombre mapuche significa 'agua blanca' por vertientes cristalinas de la cordillera de la Costa"
   },
   {
     "code": "05703",
@@ -1999,7 +2425,10 @@
     "superficie": 3491,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Felipe de Aconcagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Henry Meiggs, empresario estadounidense que construyó el ramal ferroviario en 1863",
+    "hecho": "Fundada en 1872 como nudo ferroviario clave entre Santiago, Valparaíso y el norte",
+    "dato_curioso": "Su nombre mapuche onomatopéyico imita el sonido del agua corriendo entre piedras"
   },
   {
     "code": "10107",
@@ -2013,7 +2442,10 @@
     "superficie": 4208,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Vicente Pérez Rosales, colonizador que fundó la colonia alemana de Llanquihue en 1852",
+    "hecho": "Colonizada por inmigrantes alemanes desde 1852, transformando el paisaje cultural del sur",
+    "dato_curioso": "El lago Llanquihue es el segundo lago más grande de Chile con 860 km²"
   },
   {
     "code": "13115",
@@ -2027,7 +2459,10 @@
     "superficie": 1024,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "José Toribio Larraín, hacendado colonial dueño de las tierras de Lo Barnechea",
+    "hecho": "Creada en 1981 como comuna precordillerana de alto nivel socioeconómico del Gran Santiago",
+    "dato_curioso": "Su nombre proviene del apellido francés Barnechea de una familia colonial de agricultores"
   },
   {
     "code": "13116",
@@ -2041,7 +2476,10 @@
     "superficie": 7,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro Aguirre Cerda, presidente que impulsó la vivienda social en sectores de la comuna",
+    "hecho": "Creada en 1991 segregándose de La Cisterna, con historia de tomas de terrenos en los 60",
+    "dato_curioso": "Su nombre proviene del fundo colonial Lo Espejo, propiedad jesuita del siglo XVII"
   },
   {
     "code": "13117",
@@ -2055,7 +2493,10 @@
     "superficie": 7,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Salvador Allende, presidente que inauguró viviendas sociales en la comuna en 1972",
+    "hecho": "Creada en 1975 como comuna obrera del poniente de Santiago con alta densidad poblacional",
+    "dato_curioso": "Su nombre proviene del fundo Lo Prado, referencia a praderas del río Mapocho colonial"
   },
   {
     "code": "06304",
@@ -2069,7 +2510,10 @@
     "superficie": 597,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins, libertador que poseyó la hacienda Montalván en la zona",
+    "hecho": "Fundada en 1875 como villa agrícola en el corazón de la zona vitivinícola de Colchagua",
+    "dato_curioso": "Su nombre mapuche significa 'hueco, caverna' por formaciones geológicas del sector"
   },
   {
     "code": "09109",
@@ -2083,7 +2527,10 @@
     "superficie": 9768,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cornelio Saavedra, militar que fundó el fuerte de Loncoche en 1881 durante la Ocupación",
+    "hecho": "Fundada en 1900 como colonia suiza y alemana sobre territorio mapuche conquistado",
+    "dato_curioso": "Su nombre mapuche significa 'cabeza de gente' por un cerro con forma de rostro humano"
   },
   {
     "code": "07403",
@@ -2097,7 +2544,10 @@
     "superficie": 1454,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Longaví, lonko pehuenche que defendió el territorio del valle en el siglo XVIII",
+    "hecho": "Fundada en 1875 como villa agrícola en el piedemonte andino del Maule",
+    "dato_curioso": "Su nombre mapuche significa 'cabeza de serpiente' por la forma sinuosa del río Longaví"
   },
   {
     "code": "09205",
@@ -2111,7 +2561,10 @@
     "superficie": 3914.2,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Galvarino Loncón, lonko mapuche-pehuenche del siglo XIX defensor de tierras ancestrales",
+    "hecho": "Fundada en 1897 como fuerte militar tras la Pacificación de la Araucanía",
+    "dato_curioso": "Alberga el volcán Lonquimay que erupcionó en 1988 creando el cráter Navidad en plena Navidad"
   },
   {
     "code": "08206",
@@ -2125,7 +2578,10 @@
     "superficie": 5991,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro Aguirre Cerda visitó la zona promoviendo educación rural en los años 30",
+    "hecho": "Fundada en 1965 tras separarse de Lebu, nombre por los álamos del río Tucapel",
+    "dato_curioso": "Es una de las comunas más jóvenes de Chile, creada en plena era de industrialización"
   },
   {
     "code": "05301",
@@ -2139,7 +2595,10 @@
     "superficie": 1248,
     "regionShow": "Valparaíso",
     "provinciaShow": "Los Andes",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Santa Teresa de Los Andes, primera santa chilena nacida en Santiago, canonizada aquí",
+    "hecho": "Fundada en 1791 como Villa Santa Rosa de Los Andes por Ambrosio O'Higgins",
+    "dato_curioso": "Alberga el Santuario de Santa Teresa, lugar de peregrinación con millones de visitantes anuales"
   },
   {
     "code": "08301",
@@ -2153,7 +2612,10 @@
     "superficie": 1748.2,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia fundó el fuerte original en 1552 durante conquista del sur",
+    "hecho": "Refundada en 1739 como Villa de Los Ángeles tras resistencia mapuche destruyera asentamientos previos",
+    "dato_curioso": "Su nombre completo original era Santa María de Los Ángeles de la Frontera"
   },
   {
     "code": "14104",
@@ -2167,7 +2629,10 @@
     "superficie": 1791.2,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes llegaron en 1850 transformando arquitectura y gastronomía local",
+    "hecho": "Fundada en 1903 como resultado de la colonización alemana del sur de Chile",
+    "dato_curioso": "Rodeada por 14 lagos naturales, justifica completamente su nombre geográfico"
   },
   {
     "code": "10106",
@@ -2181,7 +2646,10 @@
     "superficie": 1245.8,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes y chilotes poblaron la zona desde 1895 en adelante",
+    "hecho": "Fundada en 1980 separándose de Maullín, antes era zona de colonización agrícola",
+    "dato_curioso": "Su nombre proviene del arbusto muermo o murta, abundante en bosques locales"
   },
   {
     "code": "09206",
@@ -2195,7 +2663,10 @@
     "superficie": 8498,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lonkos mapuche-lafkenche resistieron aquí durante la Pacificación del siglo XIX",
+    "hecho": "Fundada en 1900 tras instalación de fuerte militar en territorio mapuche recién pacificado",
+    "dato_curioso": "Nombre deriva de los abundantes sauces que crecen junto al río Lumaco"
   },
   {
     "code": "04203",
@@ -2209,7 +2680,10 @@
     "superficie": 1823.8,
     "regionShow": "Coquimbo",
     "provinciaShow": "Choapa",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Diego de Almagro pasó por la zona en 1536 durante su expedición a Chile",
+    "hecho": "Fundada en 1855 como puerto exportador de cobre de minas cercanas de Choapa",
+    "dato_curioso": "Su nombre viene de vilos, un tipo de ostra o molusco abundante en sus costas"
   },
   {
     "code": "08106",
@@ -2223,7 +2697,10 @@
     "superficie": 1358,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Isidora Goyenechea, empresaria minera del carbón y figura clave del desarrollo lotino",
+    "hecho": "Primera ciudad industrial de Chile con minas submarinas de carbón desde 1852",
+    "dato_curioso": "Tiene piques mineros que se extienden 6 km bajo el océano Pacífico"
   },
   {
     "code": "09207",
@@ -2237,7 +2714,10 @@
     "superficie": 1119,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Caupolicán tenía territorios cercanos según tradición oral mapuche",
+    "hecho": "Fundada en 1885 como fuerte Lumaco durante campaña militar de Pacificación de la Araucanía",
+    "dato_curioso": "Su nombre mapuche significa agua clara o cristalina en referencia a sus ríos"
   },
   {
     "code": "06108",
@@ -2251,7 +2731,10 @@
     "superficie": 2597,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Mineros del cobre de El Teniente han sido históricos habitantes y trabajadores",
+    "hecho": "Creada en 1944 para albergar población de la mina El Teniente, la mayor mina subterránea del mundo",
+    "dato_curioso": "Su nombre viene del mapudungun y significa mujer adornada o engalanada"
   },
   {
     "code": "13118",
@@ -2265,7 +2748,10 @@
     "superficie": 129,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Viña Cousiño Macul, familia vinícola tradicional desde 1856 en la comuna",
+    "hecho": "Fue parte de encomienda colonial, territorio mapuche hasta fundación de Santiago en 1541",
+    "dato_curioso": "Alberga la viña más antigua de Chile en operación continua desde 1856"
   },
   {
     "code": "14105",
@@ -2279,7 +2765,10 @@
     "superficie": 583,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes llegaron desde 1850 estableciendo agricultura lechera",
+    "hecho": "Fundada en 1789 como San José de Mafil, misión franciscana en territorio huilliche",
+    "dato_curioso": "Su nombre huilliche significa valle de espinos o lugar de tábanos según interpretaciones"
   },
   {
     "code": "13119",
@@ -2293,7 +2782,10 @@
     "superficie": 1355,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Bernardo O'Higgins dirigió batalla de Maipú en 1818 sellando independencia chilena",
+    "hecho": "Escenario de Batalla de Maipú el 5 abril 1818, victoria decisiva de la independencia",
+    "dato_curioso": "El Templo Votivo de Maipú conmemora la batalla y es centro de peregrinación mariana"
   },
   {
     "code": "06109",
@@ -2307,7 +2799,10 @@
     "superficie": 113,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Familias viñateras tradicionales desde el siglo XIX cultivan cepas coloniales",
+    "hecho": "Fundada en 1826 con territorio rural dedicado históricamente a agricultura y viticultura",
+    "dato_curioso": "Produce vinos con cepas país traídas por conquistadores hace más de 400 años"
   },
   {
     "code": "06204",
@@ -2321,7 +2816,10 @@
     "superficie": 660,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cardenal Caro",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique mapuche Marchihue dio nombre a la zona antes de colonización hispana",
+    "hecho": "Fundada en 1891 con economía basada en agricultura y ganadería de secano costero",
+    "dato_curioso": "Su nombre mapuche significa diez pájaros o lugar donde abundan las aves"
   },
   {
     "code": "02302",
@@ -2335,7 +2833,10 @@
     "superficie": 12197,
     "regionShow": "Antofagasta",
     "provinciaShow": "Tocopilla",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "María Elena Egaña, esposa del fundador, da nombre a esta oficina salitrera",
+    "hecho": "Fundada en 1926 como oficina salitrera, única ciudad salitrera habitada de Chile",
+    "dato_curioso": "Es la última oficina salitrera habitada del mundo con producción activa de nitrato"
   },
   {
     "code": "13504",
@@ -2349,7 +2850,10 @@
     "superficie": 3935,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Melipilla",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "María del Rosario Pinto, dueña de hacienda colonial que dio nombre a la zona",
+    "hecho": "Fundada en 1897 con economía agrícola enfocada en viñedos y cultivos mediterráneos",
+    "dato_curioso": "Importante productora de uvas pisqueras y viníferas para industria nacional"
   },
   {
     "code": "14106",
@@ -2363,7 +2867,10 @@
     "superficie": 1320.5,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes transformaron la zona desde 1850 con industria maderera y cervecera",
+    "hecho": "Fundada en 1850 durante colonización alemana del sur, antes territorio huilliche",
+    "dato_curioso": "Su nombre proviene del mapudungun marikina que significa diez cóndores"
   },
   {
     "code": "07105",
@@ -2377,7 +2884,10 @@
     "superficie": 190,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique mapuche del río Maule resistió avance inca en siglo XV",
+    "hecho": "Río Maule marcó límite sur del Imperio Inca, frontera que no pudieron cruzar",
+    "dato_curioso": "El río Maule detuvo expansión inca siendo frontera natural infranqueable para Túpac Yupanqui"
   },
   {
     "code": "10108",
@@ -2391,7 +2901,10 @@
     "superficie": 8608,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Navegante huilliche recorrían río Maullín conectando Llanquihue con océano",
+    "hecho": "Fundada en 1602 con misión jesuita, luego colonizada por chilotes desde 1800",
+    "dato_curioso": "Su río navegable fue vital ruta de comercio entre Chiloé y territorio continental"
   },
   {
     "code": "02102",
@@ -2405,7 +2918,10 @@
     "superficie": 3803.9,
     "regionShow": "Antofagasta",
     "provinciaShow": "Antofagasta",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Bolivianos y chilenos disputaron territorio antes de Guerra del Pacífico en 1879",
+    "hecho": "Ocupada por Chile en 1879 durante Guerra del Pacífico, antes era puerto boliviano",
+    "dato_curioso": "Alberga fósiles de ballenas prehistóricas en Cerro Moreno de hasta 7 millones de años"
   },
   {
     "code": "09110",
@@ -2419,7 +2935,10 @@
     "superficie": 1107.3,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lonkos pehuenche fueron guardianes tradicionales del volcán Llaima y bosques de araucarias",
+    "hecho": "Fundada en 1930 como centro forestal y ganadero en territorio pehuenche",
+    "dato_curioso": "Su nombre significa cuatro ojos en mapudungun refiriéndose a lagunas cercanas"
   },
   {
     "code": "13501",
@@ -2433,7 +2952,10 @@
     "superficie": 1345,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Melipilla",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Manuel Rodríguez guerrilleó en la zona durante Reconquista española 1814-1817",
+    "hecho": "Fundada en 1742 como Villa San José de Logroño por José Manso de Velasco",
+    "dato_curioso": "Su nombre viene del mapudungun y significa cuatro pilares o cuatro almas"
   },
   {
     "code": "07304",
@@ -2447,7 +2969,10 @@
     "superficie": 1552,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Abate Juan Ignacio Molina, naturalista jesuita del siglo XVIII que describió flora chilena",
+    "hecho": "Fundada en 1742 y nombrada en honor al naturalista Abate Molina en 1872",
+    "dato_curioso": "Importante productora de arándanos, siendo Chile segundo exportador mundial de este berry"
   },
   {
     "code": "04303",
@@ -2461,7 +2986,10 @@
     "superficie": 4366.9,
     "regionShow": "Coquimbo",
     "provinciaShow": "Limarí",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gabriela Mistral enseñó en escuelas rurales de la zona a inicios del siglo XX",
+    "hecho": "Fundada en 1861 con economía basada en minería del oro y agricultura de valles",
+    "dato_curioso": "Alberga petroglifos diaguitas en Valle del Encanto con más de 2000 años de antigüedad"
   },
   {
     "code": "06110",
@@ -2475,7 +3003,10 @@
     "superficie": 524,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Trabajadores ferroviarios fueron pioneros pobladores tras llegada del tren en 1860",
+    "hecho": "Fundada en 1891 como estación ferroviaria en línea Santiago-Talca",
+    "dato_curioso": "Su nombre viene de plantas de mostaza silvestre que abundaban en campos cercanos"
   },
   {
     "code": "08305",
@@ -2489,7 +3020,10 @@
     "superficie": 1925.3,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lonkos mapuche resistieron aquí hasta 1880s durante Pacificación de la Araucanía",
+    "hecho": "Fundada en 1875 como fuerte militar durante campaña de ocupación del territorio mapuche",
+    "dato_curioso": "Su nombre mapuche significa gente de guerra o guerreros del lugar"
   },
   {
     "code": "08306",
@@ -2503,7 +3037,10 @@
     "superficie": 9349,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia fundó fuerte original en 1550 en frontera del río Biobío",
+    "hecho": "Refundada múltiples veces desde 1550, última vez en 1879 tras guerras fronterizas",
+    "dato_curioso": "Fue destruida y refundada al menos 7 veces durante 300 años de conflicto hispano-mapuche"
   },
   {
     "code": "06305",
@@ -2517,7 +3054,10 @@
     "superficie": 111,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Agricultores tradicionales cultivan viñedos centenarios desde época colonial",
+    "hecho": "Fundada en 1865 en valle agrícola dedicado a vitivinicultura y fruticultura",
+    "dato_curioso": "Su nombre mapuche significa hierba del águila o lugar donde águilas anidan"
   },
   {
     "code": "12401",
@@ -2531,7 +3071,10 @@
     "superficie": 49924.1,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Última Esperanza",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Hermann Eberhard, colono alemán descubridor de Cueva del Milodón en 1895",
+    "hecho": "Fundada en 1911 como puerto ganadero para exportación de lana patagónica",
+    "dato_curioso": "Puerta de entrada al Parque Nacional Torres del Paine, octava maravilla del mundo"
   },
   {
     "code": "06205",
@@ -2545,7 +3088,10 @@
     "superficie": 300,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cardenal Caro",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Piratas y corsarios atacaron caleta en época colonial buscando refugio y agua",
+    "hecho": "Fundada en 1971 separándose de Litueche, antes caleta de pescadores artesanales",
+    "dato_curioso": "Su nombre viene de que españoles llegaron al puerto un 25 de diciembre colonial"
   },
   {
     "code": "08307",
@@ -2559,7 +3105,10 @@
     "superficie": 1565,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Coronel José María de la Cruz dirigió batalla de Negrete en 1849 durante guerra civil",
+    "hecho": "Escenario de Batalla de Negrete en noviembre 1849 durante guerra civil chilena",
+    "dato_curioso": "Fuerte fronterizo fundado en 1607 en línea defensiva del río Biobío contra mapuches"
   },
   {
     "code": "16204",
@@ -2573,7 +3122,10 @@
     "superficie": 4012,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Bajo medio"
+    "idh": "Bajo medio",
+    "personaje": "Lonkos mapuche del valle resistieron colonización hasta tratados del siglo XVII",
+    "hecho": "Fundada en 1848 tras independencia, antes reducto mapuche en valle del Itata",
+    "dato_curioso": "Su nombre mapuche significa yerba rastrera o lugar de plantas medicinales abundantes"
   },
   {
     "code": "16303",
@@ -2587,7 +3139,10 @@
     "superficie": 4931,
     "regionShow": "Ñuble",
     "provinciaShow": "Punilla",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Caciques mapuche controlaban paso cordillerano entre valle y precordillera",
+    "hecho": "Fundada en 1848 en territorio mapuche pacificado, zona de haciendas coloniales",
+    "dato_curioso": "Su nombre viene del mapudungun y significa lugar de pájaros carpinteros"
   },
   {
     "code": "05506",
@@ -2601,7 +3156,10 @@
     "superficie": 405,
     "regionShow": "Valparaíso",
     "provinciaShow": "Quillota",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Francisco Vergara, fundador de Viña del Mar, tenía propiedades agrícolas aquí",
+    "hecho": "Fundada en 1890 como estación ferroviaria en línea Valparaíso-Santiago",
+    "dato_curioso": "Importante nudo ferroviario que conecta costa con Santiago y norte del país"
   },
   {
     "code": "09111",
@@ -2615,7 +3173,10 @@
     "superficie": 7325,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia fundó ciudad Imperial en 1551 destruida por mapuches en 1599",
+    "hecho": "Refundada en 1882 tras 283 años de abandono por destrucción mapuche de Imperial original",
+    "dato_curioso": "Ciudad Imperial original fue segunda más importante de Chile colonial antes de destrucción total"
   },
   {
     "code": "13120",
@@ -2629,7 +3190,10 @@
     "superficie": 169,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Pablo Neruda vivió en calle Lynch años 50, escribiendo poemas ñuñoínos",
+    "hecho": "Fundada en 1891 como comuna independiente, antes pueblo rural de Santiago",
+    "dato_curioso": "Su nombre mapuche significa seno o pecho materno por forma del cerro Santa Lucía"
   },
   {
     "code": "06111",
@@ -2643,7 +3207,10 @@
     "superficie": 45,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Familias campesinas tradicionales cultivan olivos centenarios desde siglo XIX",
+    "hecho": "Fundada en 1979 separándose de Rancagua, economía basada en fruticultura y olivos",
+    "dato_curioso": "Una de las comunas más jóvenes de Chile creada durante dictadura militar"
   },
   {
     "code": "02202",
@@ -2657,7 +3224,10 @@
     "superficie": 2964,
     "regionShow": "Antofagasta",
     "provinciaShow": "El Loa",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Arrieros atacameños cruzaban altiplano comerciando sal y minerales antes de ferrocarril",
+    "hecho": "Estación ferroviaria desde 1892 en línea Antofagasta-Bolivia, paso fronterizo histórico",
+    "dato_curioso": "Comuna más alta de Chile a 3700 msnm con volcán activo Ollagüe de 5870 metros"
   },
   {
     "code": "05803",
@@ -2671,7 +3241,10 @@
     "superficie": 232,
     "regionShow": "Valparaíso",
     "provinciaShow": "Marga Marga",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Jesuitas establecieron hacienda en 1600s cultivando viñedos en valle fértil",
+    "hecho": "Fundada en 1894 en valle precordillerano conocido por clima templado y agricultura",
+    "dato_curioso": "Sede del Festival de Olmué desde 1970, mayor evento folklórico de Chile"
   },
   {
     "code": "10301",
@@ -2685,7 +3258,10 @@
     "superficie": 951,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Colonos alemanes llegaron desde 1850 transformando arquitectura, industria y cultura local",
+    "hecho": "Refundada en 1796 tras 207 años abandonada por destrucción mapuche-huilliche de 1602",
+    "dato_curioso": "Fue repoblada por chilotes y españoles antes de llegada masiva de colonos alemanes"
   },
   {
     "code": "04301",
@@ -2699,7 +3275,10 @@
     "superficie": 3835,
     "regionShow": "Coquimbo",
     "provinciaShow": "Limarí",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Tomás Ovalle, vicepresidente de Chile 1830-1831, da nombre a la ciudad",
+    "hecho": "Fundada en 1831 como Villa de Ovalle en valle del Limarí con economía agrícola",
+    "dato_curioso": "Capital arqueológica de Chile con cultura Molle de hace 2500 años en valles cercanos"
   },
   {
     "code": "11302",
@@ -2713,7 +3292,10 @@
     "superficie": 8182.5,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Capitán Prat",
-    "idh": "Bajo medio"
+    "idh": "Bajo medio",
+    "personaje": "Bernardo O'Higgins inspiró nombre de esta comuna patagónica fundada en su honor",
+    "hecho": "Fundada en 1966 como proyecto colonizador de Aysén con familias de Chile central",
+    "dato_curioso": "Una de las comunas más aisladas de Chile accesible solo por Carretera Austral"
   },
   {
     "code": "13604",
@@ -2727,7 +3309,10 @@
     "superficie": 808,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Talagante",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Alberto Hurtado, santo jesuita fundador Hogar de Cristo canonizado en 2005",
+    "hecho": "Fundada en 1979 nombrada en honor al Padre Hurtado recién beatificado",
+    "dato_curioso": "Una de las comunas más jóvenes de Santiago creada en plena dictadura militar"
   },
   {
     "code": "09112",
@@ -2741,7 +3326,10 @@
     "superficie": 4007,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bartolomé de las Casas, fraile defensor de indígenas, inspiró nombre en 1900",
+    "hecho": "Fundada en 1900 como reducción para población mapuche tras Pacificación de la Araucanía",
+    "dato_curioso": "Tiene mayoría de población mapuche siendo una de las comunas más indígenas de Chile"
   },
   {
     "code": "04105",
@@ -2755,7 +3343,10 @@
     "superficie": 1495,
     "regionShow": "Coquimbo",
     "provinciaShow": "Elqui",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Gabriela Mistral nació en Vicuña pero infancia en Montegrande, Paihuano",
+    "hecho": "Fundada en 1894 en valle del Elqui, alberga Montegrande donde vivió Gabriela Mistral",
+    "dato_curioso": "Lugar más nublado de Chile paradójicamente en región de cielos más despejados del mundo"
   },
   {
     "code": "14107",
@@ -2769,7 +3360,10 @@
     "superficie": 896,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes llegaron desde 1850 desarrollando industria maderera y cervecera",
+    "hecho": "Fundada en 1895 durante colonización alemana del sur en territorio huilliche",
+    "dato_curioso": "Su nombre mapuche significa agua verde o turquesa por color de ríos locales"
   },
   {
     "code": "13404",
@@ -2783,7 +3377,10 @@
     "superficie": 820,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Maipo",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Cacique Paine controlaba territorio antes de fundación de Santiago en 1541",
+    "hecho": "Zona agrícola desde época colonial, escenario de escaramuzas durante independencia 1814-1818",
+    "dato_curioso": "Importante productor de vinos con viñedos patrimoniales de más de 100 años"
   },
   {
     "code": "10404",
@@ -2797,7 +3394,10 @@
     "superficie": 2763.7,
     "regionShow": "Los Lagos",
     "provinciaShow": "Palena",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos chilotes poblaron valle desde 1920 en difícil colonización patagónica",
+    "hecho": "Fundada en 1979 en zona limítrofe con Argentina, históricamente disputada territorialmente",
+    "dato_curioso": "Una de las comunas más lluviosas de Chile con más de 3000 mm anuales"
   },
   {
     "code": "06306",
@@ -2811,7 +3411,10 @@
     "superficie": 237,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona vinícola, hogar de enólogos del Valle de Colchagua",
+    "hecho": "Fundada en 1891, es parte del corazón vitivinícola del Valle de Colchagua.",
+    "dato_curioso": "Su nombre proviene del árbol palma chilena que abundaba en la zona colonial."
   },
   {
     "code": "14108",
@@ -2825,7 +3428,10 @@
     "superficie": 3292,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Bernardo O'Higgins pasó por la zona durante campañas militares independentistas",
+    "hecho": "Fundada en 1946, es conocida como la Ciudad de las Rosas por sus 24 plazas.",
+    "dato_curioso": "Su nombre mapuche significa 'tierra de pumas' y tiene acceso a 7 lagos cercanos."
   },
   {
     "code": "05704",
@@ -2839,7 +3445,10 @@
     "superficie": 1219,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Felipe de Aconcagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola, cuna de agricultores del Valle del Aconcagua",
+    "hecho": "Creada en 1891, su territorio fue escenario de encuentros entre españoles y picunches.",
+    "dato_curioso": "Es uno de los mayores productores de paltas de exportación en Chile."
   },
   {
     "code": "05403",
@@ -2853,7 +3462,10 @@
     "superficie": 643,
     "regionShow": "Valparaíso",
     "provinciaShow": "Petorca",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Juan Williams Rebolledo, almirante que capturó la Covadonga en Papudo (1865)",
+    "hecho": "El Combate Naval de Papudo (1865) marcó la captura de la corbeta española Covadonga.",
+    "dato_curioso": "Fue el primer balneario aristocrático de Chile, visitado por la élite desde 1850."
   },
   {
     "code": "06206",
@@ -2867,7 +3479,10 @@
     "superficie": 562,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cardenal Caro",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona rural, hogar de comunidades agrícolas y pescadores artesanales",
+    "hecho": "Creada en 1979, su nombre proviene de formaciones rocosas costeras llamadas paredones.",
+    "dato_curioso": "Posee extensas playas vírgenes y es zona de anidación de aves marinas migratorias."
   },
   {
     "code": "07404",
@@ -2881,7 +3496,10 @@
     "superficie": 1638,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pablo Neruda, poeta y Premio Nobel, nació aquí en 1904",
+    "hecho": "Fundada en 1795, fue cuna del poeta Pablo Neruda, nacido como Neftalí Reyes.",
+    "dato_curioso": "Es famosa por su chicha de uva y celebra la Fiesta de la Vendimia anualmente."
   },
   {
     "code": "13121",
@@ -2895,7 +3513,10 @@
     "superficie": 10,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro Aguirre Cerda, Presidente de Chile (1938-1941), da nombre a la comuna",
+    "hecho": "Creada en 1981, lleva el nombre del presidente radical Pedro Aguirre Cerda.",
+    "dato_curioso": "Alberga el Club Hípico de Santiago, uno de los hipódromos más antiguos del país."
   },
   {
     "code": "07106",
@@ -2909,7 +3530,10 @@
     "superficie": 332,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola del Valle del Maule, hogar de viticultores tradicionales",
+    "hecho": "Fundada en 1891, su territorio fue habitado por comunidades mapuches promaucaes.",
+    "dato_curioso": "Su nombre proviene del mapudungun 'pelarko', que significa agua de arcilla."
   },
   {
     "code": "07203",
@@ -2923,7 +3547,10 @@
     "superficie": 371,
     "regionShow": "Maule",
     "provinciaShow": "Cauquenes",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Comunidad de pescadores artesanales y agricultores costeros",
+    "hecho": "El terremoto y tsunami de 2010 devastó la comuna, reconstruida con ayuda internacional.",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de cholgas', molusco abundante en sus costas."
   },
   {
     "code": "16105",
@@ -2937,7 +3564,10 @@
     "superficie": 5627,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona mapuche histórica, territorio de lonkos locales prehispánicos",
+    "hecho": "Creada en 1891, es famosa por el yacimiento paleontológico con huellas de megafauna.",
+    "dato_curioso": "Posee huellas fosilizadas de mastodonte y milodón de hace 10.000 años."
   },
   {
     "code": "13605",
@@ -2951,7 +3581,10 @@
     "superficie": 69,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Talagante",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Miguel Carrera visitó haciendas de la zona durante la Independencia",
+    "hecho": "Fundada en 1831, fue escenario de combates durante las guerras civiles del siglo XIX.",
+    "dato_curioso": "Su Plaza de Armas tiene una réplica de la Estatua de la Libertad de 6 metros."
   },
   {
     "code": "13122",
@@ -2965,7 +3598,10 @@
     "superficie": 54,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Zona residencial moderna, hogar de deportistas y artistas contemporáneos",
+    "hecho": "Creada en 1981, su nombre significa 'hermanos que se encuentran' en mapudungun.",
+    "dato_curioso": "Alberga el Santuario de la Naturaleza Quebrada de Macul con flora nativa única."
   },
   {
     "code": "07107",
@@ -2979,7 +3615,10 @@
     "superficie": 9568,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio histórico mapuche, zona de lonkos del Valle del Maule",
+    "hecho": "Fundada en 1891, su territorio fue frontera entre mapuches y españoles coloniales.",
+    "dato_curioso": "Su nombre mapuche significa 'lugar donde se juega chueca', deporte ancestral."
   },
   {
     "code": "08107",
@@ -2993,7 +3632,10 @@
     "superficie": 1076,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Pedro de Valdivia fundó aquí Concepción la Vieja en 1550",
+    "hecho": "Fue la tercera ciudad fundada en Chile (1550), destruida por tsunamis repetidamente.",
+    "dato_curioso": "La antigua Concepción estuvo aquí hasta 1751, cuando se trasladó al interior."
   },
   {
     "code": "06307",
@@ -3007,7 +3649,10 @@
     "superficie": 2826,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera y Bernardo O'Higgins pasaron por aquí rumbo al sur",
+    "hecho": "Aquí se firmó el Tratado de Peralillo (1814) entre Carrera y O'Higgins.",
+    "dato_curioso": "Es puerta de entrada al Valle de Colchagua y sus viñedos de clase mundial."
   },
   {
     "code": "09113",
@@ -3021,7 +3666,10 @@
     "superficie": 3307,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio mapuche histórico, zona de resistencia durante la Pacificación de la Araucanía",
+    "hecho": "Fundada en 1897, alberga un museo ferroviario con locomotoras de la era del salitre.",
+    "dato_curioso": "Su Museo Ferroviario conserva 13 locomotoras a vapor del siglo XIX y XX."
   },
   {
     "code": "05404",
@@ -3035,7 +3683,10 @@
     "superficie": 1517,
     "regionShow": "Valparaíso",
     "provinciaShow": "Petorca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola afectada por sequía, hogar de agricultores tradicionales",
+    "hecho": "Fundada en 1753, su río ha sufrido severa crisis hídrica por monocultivos.",
+    "dato_curioso": "Fue centro minero de oro colonial y hoy enfrenta grave escasez de agua."
   },
   {
     "code": "06112",
@@ -3049,7 +3700,10 @@
     "superficie": 1531,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona del linaje O'Higgins, cercana a haciendas familiares del libertador",
+    "hecho": "Fundada en 1891, su nombre proviene del árbol nativo peumo de la zona.",
+    "dato_curioso": "Es reconocida por su producción de sandías y melones de exportación."
   },
   {
     "code": "01405",
@@ -3063,7 +3717,10 @@
     "superficie": 8934.3,
     "regionShow": "Tarapacá",
     "provinciaShow": "Tamarugal",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Comunidades aymaras ancestrales han habitado este oasis milenariamente",
+    "hecho": "Oasis preincaico famoso por sus cultivos de limones, mangos y alfajores artesanales.",
+    "dato_curioso": "Sus termas naturales de Cocha Resbaladero alcanzan 33°C todo el año."
   },
   {
     "code": "06113",
@@ -3077,7 +3734,10 @@
     "superficie": 320,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio del cacique Tanjalonko, quien resistió conquista española en la zona",
+    "hecho": "Creada en 1891, su nombre mapuche significa 'pequeño degua' (ratón de campo).",
+    "dato_curioso": "Es la comuna más pequeña de la Región de O'Higgins en superficie."
   },
   {
     "code": "06201",
@@ -3091,7 +3751,10 @@
     "superficie": 7491,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cardenal Caro",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Agustín Ross Edwards, filántropo que modernizó Pichilemu como balneario en 1900",
+    "hecho": "Declarada Capital Nacional del Surf, sus olas atraen campeonatos internacionales desde 1980.",
+    "dato_curioso": "La Puntilla es considerada una de las mejores olas izquierdas del mundo."
   },
   {
     "code": "16106",
@@ -3105,7 +3768,10 @@
     "superficie": 1164,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Aníbal Pinto, presidente de Chile (1876-1881), da nombre a la comuna",
+    "hecho": "Fundada en 1897, lleva el nombre del presidente Aníbal Pinto Garmendia.",
+    "dato_curioso": "Es atravesada por el Camino de la Plata, ruta colonial de arrieros histórica."
   },
   {
     "code": "13202",
@@ -3119,7 +3785,10 @@
     "superficie": 4453,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Cordillera",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "José Toribio Medina, historiador y bibliógrafo, vivió en Hacienda Macul aquí",
+    "hecho": "Fundada en 1891, alberga viñedos históricos como Concha y Toro desde 1883.",
+    "dato_curioso": "Su nombre mapuche significa 'cesta de totora' usada para transportar frutas."
   },
   {
     "code": "09114",
@@ -3133,7 +3802,10 @@
     "superficie": 5807,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio mapuche, zona de lonkos durante la ocupación de la Araucanía",
+    "hecho": "Fundada en 1899, fue nodo ferroviario clave para colonos alemanes hacia Temuco.",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de entrada' o 'puerta de la tierra'."
   },
   {
     "code": "06308",
@@ -3147,7 +3819,10 @@
     "superficie": 1469,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio del cacique Topocalma, líder picunche local en época colonial",
+    "hecho": "Fundada en 1891, fue zona de haciendas agrícolas durante la Colonia española.",
+    "dato_curioso": "Su nombre proviene de 'pequeña plaza' o explanada usada en tiempos coloniales."
   },
   {
     "code": "16205",
@@ -3161,7 +3836,10 @@
     "superficie": 2823,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola, hogar de comunidades campesinas del Valle del Itata",
+    "hecho": "Creada en 1891, su nombre proviene de un paso de montaña o portezuelo local.",
+    "dato_curioso": "Produce vinos tradicionales del Valle del Itata con cepas ancestrales únicas."
   },
   {
     "code": "12301",
@@ -3175,7 +3853,10 @@
     "superficie": 9707.4,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Tierra del Fuego",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Colonos croatas fundaron la ciudad durante la fiebre del oro en Tierra del Fuego",
+    "hecho": "Fundada en 1894 durante la fiebre del oro en Tierra del Fuego chilena.",
+    "dato_curioso": "Es la única ciudad chilena ubicada en la Isla Grande de Tierra del Fuego."
   },
   {
     "code": "01401",
@@ -3189,7 +3870,10 @@
     "superficie": 13765.8,
     "regionShow": "Tarapacá",
     "provinciaShow": "Tamarugal",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Centro obrero salitrero, hogar de pampinos durante el auge del nitrato",
+    "hecho": "Fue campamento salitrero y nodo ferroviario durante el auge del salitre 1880-1930.",
+    "dato_curioso": "Alberga los geoglifos de Pintados, con más de 400 figuras precolombinas gigantes."
   },
   {
     "code": "12302",
@@ -3203,7 +3887,10 @@
     "superficie": 4253.4,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Tierra del Fuego",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Comunidad ganadera ovejera, territorio de colonos magallánicos pioneros",
+    "hecho": "Creada en 1979, es la comuna más oriental de Chile continental en Tierra del Fuego.",
+    "dato_curioso": "Tiene una de las densidades poblacionales más bajas de Chile: menos de 0.1 hab/km²."
   },
   {
     "code": "13123",
@@ -3217,7 +3904,10 @@
     "superficie": 143,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Pedro de Valdivia da nombre a su avenida principal, eje histórico de Santiago",
+    "hecho": "Creada en 1897, fue zona de canales y chacras antes de urbanizarse en el siglo XX.",
+    "dato_curioso": "Alberga el Barrio Italia, conocido por su gastronomía y diseño boutique contemporáneo."
   },
   {
     "code": "05105",
@@ -3231,7 +3921,10 @@
     "superficie": 300,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Comunidades changos ancestrales habitaron la costa de Puchuncaví prehispánicamente",
+    "hecho": "Alberga el Complejo Industrial Ventanas, zona de sacrificio ambiental desde 1960.",
+    "dato_curioso": "Su nombre significa 'lugar de fiestas y bailes' en lengua chango local."
   },
   {
     "code": "09115",
@@ -3245,7 +3938,10 @@
     "superficie": 1248.5,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Territorio mapuche, zona turística moderna visitada por aventureros internacionales",
+    "hecho": "Fundada en 1940, es capital del turismo aventura con volcán Villarrica activo cercano.",
+    "dato_curioso": "Su nombre mapuche significa 'entrada a la cordillera' o 'paso montañoso'."
   },
   {
     "code": "13124",
@@ -3259,7 +3955,10 @@
     "superficie": 197,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Zona agrícola histórica, hoy alberga el Aeropuerto Internacional de Santiago",
+    "hecho": "Creada en 1981, alberga el Aeropuerto Arturo Merino Benítez desde 1961.",
+    "dato_curioso": "Su nombre mapuche significa 'charco de agua' por las lagunas que existían."
   },
   {
     "code": "13201",
@@ -3273,7 +3972,10 @@
     "superficie": 88,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Cordillera",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Comuna más poblada de Chile, hogar de diversos artistas y deportistas contemporáneos",
+    "hecho": "Es la comuna más poblada de Chile con más de 600.000 habitantes desde 2010.",
+    "dato_curioso": "Su nombre proviene del puente sobre el río Maipo construido en época colonial."
   },
   {
     "code": "10101",
@@ -3287,7 +3989,10 @@
     "superficie": 1673,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Vicente Pérez Rosales lideró colonización alemana que fundó la ciudad en 1853",
+    "hecho": "Fundada en 1853, lleva el nombre del presidente Manuel Montt Torres.",
+    "dato_curioso": "Es la puerta de entrada a la Patagonia y Carretera Austral chilenas."
   },
   {
     "code": "10302",
@@ -3301,7 +4006,10 @@
     "superficie": 1795.7,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes fundaron la ciudad en 1852 a orillas del Lago Llanquihue",
+    "hecho": "Fundada en 1852 por colonos alemanes, conserva arquitectura bávara histórica intacta.",
+    "dato_curioso": "Su nombre honra al mes de octubre (October) de su fundación alemana."
   },
   {
     "code": "10109",
@@ -3315,7 +4023,10 @@
     "superficie": 4064.9,
     "regionShow": "Los Lagos",
     "provinciaShow": "Llanquihue",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Colonos alemanes llegaron en 1853, Antonio Varas da nombre a la ciudad",
+    "hecho": "Fundada en 1853, es llamada 'Ciudad de las Rosas' por su arquitectura alemana.",
+    "dato_curioso": "Ofrece vistas panorámicas a los volcanes Osorno, Calbuco y Tronador simultáneamente."
   },
   {
     "code": "06309",
@@ -3329,7 +4040,10 @@
     "superficie": 441,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona rural, territorio de comunidades campesinas del Valle de Colchagua",
+    "hecho": "Fundada en 1891, su nombre mapuche significa 'lugar del puma' o 'territorio felino'.",
+    "dato_curioso": "Produce vinos artesanales y es zona de crianza de caballos chilenos de rodeo."
   },
   {
     "code": "04304",
@@ -3343,7 +4057,10 @@
     "superficie": 1339,
     "regionShow": "Coquimbo",
     "provinciaShow": "Limarí",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gabriela Mistral visitó escuelas rurales de la zona en su labor pedagógica",
+    "hecho": "Fundada en 1840, fue centro minero de cobre y oro desde la época colonial.",
+    "dato_curioso": "Su nombre diaguita significa 'lugar donde hay sombra' por sus quebradas."
   },
   {
     "code": "12101",
@@ -3357,7 +4074,10 @@
     "superficie": 17846.3,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Magallanes",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Menéndez, empresario ganadero que fundó imperio económico en Magallanes en 1890",
+    "hecho": "Fundada en 1848, fue puerto estratégico antes del Canal de Panamá (1914).",
+    "dato_curioso": "Es la ciudad más austral de Chile continental y capital de la Antártica chilena."
   },
   {
     "code": "10206",
@@ -3371,7 +4091,10 @@
     "superficie": 973,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Comunidad chilota tradicional, arquitectos de iglesias patrimonio UNESCO",
+    "hecho": "Alberga la Iglesia de Puqueldón (1904), Patrimonio de la Humanidad UNESCO desde 2000.",
+    "dato_curioso": "Su economía se basa en miticultura, siendo gran productor de choritos chilenos."
   },
   {
     "code": "09208",
@@ -3385,7 +4108,10 @@
     "superficie": 4649,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Lautaro, toqui mapuche, luchó en esta zona durante Guerra de Arauco siglo XVI",
+    "hecho": "Fundada en 1553 como fuerte español, destruida y reconstruida múltiples veces hasta 1870.",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de danzas ceremoniales' o territorio festivo."
   },
   {
     "code": "10303",
@@ -3399,7 +4125,10 @@
     "superficie": 1458.8,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos chilotes y alemanes se establecieron aquí en el siglo XIX",
+    "hecho": "Fundada en 1911, su territorio fue habitado por comunidades mapuche-huilliche.",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de barro' por sus suelos arcillosos húmedos."
   },
   {
     "code": "05705",
@@ -3413,7 +4142,10 @@
     "superficie": 1474,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Felipe de Aconcagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio del cacique Quillota, líder picunche del Valle del Aconcagua colonial",
+    "hecho": "Fundada en 1821, su valle fue ruta del Camino del Inca prehispánico.",
+    "dato_curioso": "Su nombre significa 'lugar de pequeñas vegas' en lengua cacán diaguita."
   },
   {
     "code": "15201",
@@ -3427,7 +4159,10 @@
     "superficie": 5902.5,
     "regionShow": "Arica y Parinacota",
     "provinciaShow": "Parinacota",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Comunidades aymaras ancestrales habitan este pueblo desde épocas preincaicas",
+    "hecho": "Fundada en 1580, es una de las localidades habitadas más altas de Chile a 3.500 msnm.",
+    "dato_curioso": "Sirve como base de aclimatación para visitar el Parque Nacional Lauca a 4.500 msnm."
   },
   {
     "code": "10304",
@@ -3441,7 +4176,10 @@
     "superficie": 1597.9,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio mapuche-huilliche, zona de termas ancestrales usadas ceremonialmente",
+    "hecho": "Alberga el Parque Nacional Puyehue y sus famosas Termas de Puyehue desde 1930.",
+    "dato_curioso": "Su volcán entró en erupción en 2011, cubriendo Argentina de cenizas volcánicas."
   },
   {
     "code": "10207",
@@ -3455,7 +4193,10 @@
     "superficie": 3329,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Comunidad chilota tradicional, constructores navales y pescadores artesanales",
+    "hecho": "Fundada en 1900, conserva arquitectura chilota tradicional de palafitos y tejuelas.",
+    "dato_curioso": "Su nombre mapuche significa 'lugar de lágrimas' según leyenda de amor trágico."
   },
   {
     "code": "10208",
@@ -3469,7 +4210,10 @@
     "superficie": 3244,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Comunidad chilota, pescadores y mitilicultores del fin de la Carretera Panamericana",
+    "hecho": "Es el punto final de la Carretera Panamericana que inicia en Alaska.",
+    "dato_curioso": "Su economía depende de la industria pesquera y mitilicultura de choritos y ostras."
   },
   {
     "code": "10209",
@@ -3483,7 +4227,10 @@
     "superficie": 4403,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Francisco Coloane, escritor chileno, ambientó cuentos en paisajes de Chiloé cercanos",
+    "hecho": "Fundada en 1900, conserva patrimonio chilote con iglesia y cementerio en islote.",
+    "dato_curioso": "Su cementerio está en el islote Aulin, conectado por pasarela de madera de 500 metros."
   },
   {
     "code": "08308",
@@ -3497,7 +4244,10 @@
     "superficie": 1123.7,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Territorio mapuche, zona de resistencia durante Guerra de Arauco colonial",
+    "hecho": "Fundada en 1897, fue territorio fronterizo entre españoles y mapuches siglos XVII-XVIII.",
+    "dato_curioso": "Su nombre mapuche significa 'agua de tres partes' por confluencia de tres ríos."
   },
   {
     "code": "13125",
@@ -3511,7 +4261,10 @@
     "superficie": 58,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Cacique Quilicura - Líder indígena que dio nombre a la zona",
+    "hecho": "Fue zona rural hasta los años 80, cuando se convirtió en polo industrial de Santiago.",
+    "dato_curioso": "Alberga el aeropuerto privado Tobalaba y uno de los parques industriales más grandes del país."
   },
   {
     "code": "08309",
@@ -3525,7 +4278,10 @@
     "superficie": 1121.8,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos suizos - Fundadores de la comunidad agrícola en el siglo XIX",
+    "hecho": "Fundada en 1897, su nombre proviene del mapudungún 'quilleco' que significa 'agua de lagartos'.",
+    "dato_curioso": "Es una de las comunas más pequeñas de Biobío, con economía basada en agricultura cerealera."
   },
   {
     "code": "16107",
@@ -3539,7 +4295,10 @@
     "superficie": 423,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Alonso de Ercilla - Poeta que mencionó la zona en La Araucana",
+    "hecho": "Fue escenario de importantes batallas durante la Guerra de Arauco en el siglo XVI.",
+    "dato_curioso": "Su nombre significa 'lágrimas' en mapudungún, posiblemente por sus abundantes lluvias."
   },
   {
     "code": "05501",
@@ -3553,7 +4312,10 @@
     "superficie": 302,
     "regionShow": "Valparaíso",
     "provinciaShow": "Quillota",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ambrosio O'Higgins - Gobernador que impulsó su desarrollo urbano en el siglo XVIII",
+    "hecho": "Fundada oficialmente en 1717, fue importante centro agrícola durante la Colonia.",
+    "dato_curioso": "Es conocida como 'La Ciudad del Sol' y produce gran parte de la fruta del país."
   },
   {
     "code": "05801",
@@ -3567,7 +4329,10 @@
     "superficie": 5369,
     "regionShow": "Valparaíso",
     "provinciaShow": "Marga Marga",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Andrés Sabella - Poeta nortino que vivió sus últimos años en la comuna",
+    "hecho": "Declarada ciudad en 1893, su nombre significa 'lugar de tórtolas' en mapudungún.",
+    "dato_curioso": "Alberga el Parque El Retiro, uno de los pulmones verdes más importantes de Valparaíso."
   },
   {
     "code": "10210",
@@ -3581,7 +4346,10 @@
     "superficie": 1607,
     "regionShow": "Los Lagos",
     "provinciaShow": "Chiloé",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Franciscanos jesuitas - Construyeron las iglesias de Chiloé declaradas Patrimonio de la Humanidad",
+    "hecho": "Sus iglesias de Achao y Quinchao son Patrimonio Mundial de la UNESCO desde 2000.",
+    "dato_curioso": "Es una isla-comuna famosa por su arquitectura religiosa de madera y tradiciones navales."
   },
   {
     "code": "06114",
@@ -3595,7 +4363,10 @@
     "superficie": 93,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera - Patriota que estableció cuarteles militares en la zona",
+    "hecho": "Su nombre proviene de una 'quinta' o hacienda colonial ubicada en territorio mapuche.",
+    "dato_curioso": "Es una de las comunas más pequeñas de O'Higgins, dedicada principalmente a la agricultura."
   },
   {
     "code": "13126",
@@ -3609,7 +4380,10 @@
     "superficie": 13,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Claudio Gay - Naturalista que impulsó la creación del Parque Quinta Normal en 1842",
+    "hecho": "El Parque Quinta Normal fue inaugurado en 1842 como jardín botánico y centro científico.",
+    "dato_curioso": "Concentra 5 museos nacionales en el Parque Quinta Normal, el complejo cultural más denso del país."
   },
   {
     "code": "05107",
@@ -3623,7 +4397,10 @@
     "superficie": 148,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia - Conquistador que desembarcó cerca de Quintero en 1536",
+    "hecho": "Fue declarada zona de sacrificio ambiental debido a su alto nivel de contaminación industrial.",
+    "dato_curioso": "Posee 12 playas a lo largo de su costa y es conocida por su gastronomía marina."
   },
   {
     "code": "16201",
@@ -3637,7 +4414,10 @@
     "superficie": 589,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Caciques mapuches - Defendieron el territorio durante la Guerra de Arauco",
+    "hecho": "Fue uno de los epicentros del terremoto de 2010, con el 80% de sus viviendas destruidas.",
+    "dato_curioso": "Su nombre significa 'lugar de cuervos' en mapudungún, abundantes en la zona."
   },
   {
     "code": "06101",
@@ -3651,7 +4431,10 @@
     "superficie": 2603,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Bernardo O'Higgins - Héroe que combatió en el Desastre de Rancagua en 1814",
+    "hecho": "El Desastre de Rancagua de 1814 fue una derrota patriota clave en la Independencia.",
+    "dato_curioso": "Es la capital mundial del rodeo chileno y sede del campeonato nacional anual."
   },
   {
     "code": "16206",
@@ -3665,7 +4448,10 @@
     "superficie": 2483,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Bajo alto"
+    "idh": "Bajo alto",
+    "personaje": "Campesinos sublevados - Protagonistas de la masacre de Ranquil en 1934",
+    "hecho": "Escenario de la Masacre de Ranquil en 1934, donde murieron cientos de campesinos mapuches.",
+    "dato_curioso": "Es una de las comunas más remotas de Ñuble, con fuerte presencia de comunidades mapuches."
   },
   {
     "code": "07305",
@@ -3679,7 +4465,10 @@
     "superficie": 309,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Fundadores coloniales - Establecieron la primera capilla en el siglo XVIII",
+    "hecho": "Fundada como asentamiento colonial agrícola en el Valle Central del Maule.",
+    "dato_curioso": "Su economía se basa en la vitivinicultura y la producción de vinos de exportación."
   },
   {
     "code": "13127",
@@ -3693,7 +4482,10 @@
     "superficie": 16,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Andrés Bello - Intelectual que frecuentaba el Cementerio General ubicado en la comuna",
+    "hecho": "Alberga el Cementerio General desde 1821, el más antiguo e importante de Chile.",
+    "dato_curioso": "La comuna recibe su nombre del Convento de la Recoleta Dominica, fundado en 1754."
   },
   {
     "code": "09209",
@@ -3707,7 +4499,10 @@
     "superficie": 2674,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes - Impulsaron el desarrollo agrícola de la zona en el siglo XIX",
+    "hecho": "Fundada en 1895, fue importante nudo ferroviario durante la expansión del tren al sur.",
+    "dato_curioso": "Su nombre significa 'agua de los peñascos' y es centro agrícola de La Araucanía."
   },
   {
     "code": "13128",
@@ -3721,7 +4516,10 @@
     "superficie": 24,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Manuel Rodríguez - Guerrillero que operó en la zona durante la Reconquista",
+    "hecho": "Fue zona rural de Santiago hasta mediados del siglo XX, con quintas y haciendas.",
+    "dato_curioso": "El Cerro Renca ofrece una vista panorámica de Santiago y es reserva natural urbana."
   },
   {
     "code": "06115",
@@ -3735,7 +4533,10 @@
     "superficie": 755,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Rengo - Líder mapuche que dio nombre al territorio",
+    "hecho": "Fundada oficialmente en 1833, fue importante centro militar durante la Independencia.",
+    "dato_curioso": "Es conocida como 'La Capital del Folklore Chileno' y sede del Festival Nacional del Folklore."
   },
   {
     "code": "06116",
@@ -3749,7 +4550,10 @@
     "superficie": 673,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Cacique Requinoa - Autoridad mapuche local del periodo colonial",
+    "hecho": "Fundada en 1897, su economía siempre ha estado ligada a la agricultura del Valle Central.",
+    "dato_curioso": "Produce importantes volúmenes de vino y fruta de exportación, especialmente uvas."
   },
   {
     "code": "07405",
@@ -3763,7 +4567,10 @@
     "superficie": 827,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera - Militar que estableció posiciones estratégicas en la zona",
+    "hecho": "Fundada en 1860, su nombre alude a un 'retiro' o refugio rural del siglo XIX.",
+    "dato_curioso": "Es puerta de entrada a la cordillera del Maule y a centros de turismo aventura."
   },
   {
     "code": "05303",
@@ -3777,7 +4584,10 @@
     "superficie": 1225,
     "regionShow": "Valparaíso",
     "provinciaShow": "Los Andes",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos agrícolas - Fundadores de la comunidad rural en el Valle de Aconcagua",
+    "hecho": "Fundada en 1897, era conocida como 'rincón' por su ubicación aislada en el valle.",
+    "dato_curioso": "Es una de las comunas más pequeñas de Valparaíso, con economía agrícola tradicional."
   },
   {
     "code": "14204",
@@ -3791,7 +4601,10 @@
     "superficie": 2211.7,
     "regionShow": "Los Ríos",
     "provinciaShow": "Ranco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes - Poblaron masivamente la zona desde 1850 en adelante",
+    "hecho": "Fundada en 1821, fue importante puerto fluvial durante la colonización del sur de Chile.",
+    "dato_curioso": "Su río homónimo es navegable y fue ruta clave para la colonización alemana del sur."
   },
   {
     "code": "07108",
@@ -3805,7 +4618,10 @@
     "superficie": 431,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Agricultores del Valle Central - Fundadores de la comuna agrícola en el siglo XIX",
+    "hecho": "Fundada en 1864, su economía siempre ha estado basada en la agricultura de riego.",
+    "dato_curioso": "Produce importantes volúmenes de arroz y es conocida por sus cultivos bajo riego."
   },
   {
     "code": "04305",
@@ -3819,7 +4635,10 @@
     "superficie": 2180,
     "regionShow": "Coquimbo",
     "provinciaShow": "Limarí",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "García Hurtado de Mendoza - Gobernador colonial que exploró el valle en el siglo XVI",
+    "hecho": "Su valle es uno de los pocos lugares de Chile donde se cultiva la papaya chilena.",
+    "dato_curioso": "Alberga el observatorio astronómico Cruz del Sur y cielos excepcionalmente limpios."
   },
   {
     "code": "11402",
@@ -3833,7 +4652,10 @@
     "superficie": 5997.2,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "General Carrera",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Carlos Ibáñez del Campo - Presidente que impulsó la colonización de Aysén",
+    "hecho": "Fundada en 1983, es una de las comunas más jóvenes de Chile en la Patagonia.",
+    "dato_curioso": "Está a orillas del Lago General Carrera, el más grande de Chile y segundo de Sudamérica."
   },
   {
     "code": "10305",
@@ -3847,7 +4669,10 @@
     "superficie": 1265.7,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Colonos alemanes - Pobladores que llegaron durante la colonización del sur en 1850",
+    "hecho": "Fundada oficialmente en 1891, fue importante nudo ferroviario hacia la Patagonia.",
+    "dato_curioso": "Su economía se basa en la ganadería lechera y la producción de quesos artesanales."
   },
   {
     "code": "12103",
@@ -3861,7 +4686,10 @@
     "superficie": 17248,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Magallanes",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Colonos patagónicos - Primeros pobladores estancieros a fines del siglo XIX",
+    "hecho": "Fundada en 1979, es una de las comunas más australes y despobladas de Chile.",
+    "dato_curioso": "Alberga la Reserva Nacional Magallanes y extensas estancias ganaderas de ovinos."
   },
   {
     "code": "07306",
@@ -3875,7 +4703,10 @@
     "superficie": 1597,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Fundadores coloniales - Establecieron haciendas agrícolas en el Valle de Curicó",
+    "hecho": "Fundada en 1891, su nombre proviene de los bosques de romero que crecían en la zona.",
+    "dato_curioso": "Es importante productora de vino y cuenta con numerosas viñas de exportación."
   },
   {
     "code": "09116",
@@ -3889,7 +4720,10 @@
     "superficie": 4008,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Bajo medio"
+    "idh": "Bajo medio",
+    "personaje": "Cornelio Saavedra - Militar que comandó la ocupación de la Araucanía",
+    "hecho": "Fue fundada en 1895 sobre el antiguo fuerte español de San José de Toltén.",
+    "dato_curioso": "Alberga el Lago Budi, el único lago salado de Chile y territorio mapuche lafkenche."
   },
   {
     "code": "07307",
@@ -3903,7 +4737,10 @@
     "superficie": 5488,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Misioneros franciscanos - Fundadores de la parroquia colonial en el siglo XVIII",
+    "hecho": "Su nombre proviene de la devoción religiosa de los fundadores coloniales del Valle Central.",
+    "dato_curioso": "Es una comuna eminentemente agrícola, productora de cereales y frutas del Maule."
   },
   {
     "code": "04204",
@@ -3917,7 +4754,10 @@
     "superficie": 3445,
     "regionShow": "Coquimbo",
     "provinciaShow": "Choapa",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Diego de Almagro - Explorador que atravesó la zona en su expedición a Chile en 1536",
+    "hecho": "Fundada en 1844, fue importante centro minero de oro y cobre en el siglo XIX.",
+    "dato_curioso": "Posee petroglifos prehispánicos de la cultura Molle en el Valle del Choapa."
   },
   {
     "code": "05601",
@@ -3931,7 +4771,10 @@
     "superficie": 405,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Antonio",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Arturo Prat - Héroe naval cuyo monumento principal está en el puerto",
+    "hecho": "Inaugurado en 1912, es el principal puerto de Chile para contenedores y carga general.",
+    "dato_curioso": "Es el puerto más cercano a Santiago y maneja el 30% del comercio exterior chileno."
   },
   {
     "code": "13401",
@@ -3945,7 +4788,10 @@
     "superficie": 155,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Maipo",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Bernardo O'Higgins - Héroe cuyo nombre fue adoptado para la comuna en 1821",
+    "hecho": "Fue declarada ciudad en 1896 y ha sido importante centro industrial del sur de Santiago.",
+    "dato_curioso": "Es la segunda comuna más poblada de la Región Metropolitana después de Puente Alto."
   },
   {
     "code": "16301",
@@ -3959,7 +4805,10 @@
     "superficie": 874,
     "regionShow": "Ñuble",
     "provinciaShow": "Punilla",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Carlos III de España - Rey en cuyo honor fue fundada la ciudad en 1800",
+    "hecho": "Fundada oficialmente en 1800, fue un fuerte español durante la Guerra de Arauco.",
+    "dato_curioso": "Es la capital histórica de la provincia de Ñuble y centro agrícola tradicional."
   },
   {
     "code": "07109",
@@ -3973,7 +4822,10 @@
     "superficie": 4504,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Papa Clemente - Santo en cuyo honor fue nombrada la comuna colonial",
+    "hecho": "Fundada en 1893, es puerta de entrada al Parque Nacional Radal Siete Tazas.",
+    "dato_curioso": "Alberga las espectaculares cascadas de Siete Tazas, uno de los destinos turísticos del Maule."
   },
   {
     "code": "05304",
@@ -3987,7 +4839,10 @@
     "superficie": 13616,
     "regionShow": "Valparaíso",
     "provinciaShow": "Los Andes",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Hermanos Matte - Industriales que desarrollaron la minería local en el siglo XIX",
+    "hecho": "Fundada en 1891, fue importante centro minero de cobre en el Valle del Aconcagua.",
+    "dato_curioso": "Es puerta de entrada a la cordillera de Los Andes y al Parque Andino Juncal."
   },
   {
     "code": "16304",
@@ -4001,7 +4856,10 @@
     "superficie": 1568.3,
     "regionShow": "Ñuble",
     "provinciaShow": "Punilla",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Papa Fabián - Santo patrono de la parroquia fundacional colonial",
+    "hecho": "Fundada en 1898, es puerta de entrada a los centros de esquí de la cordillera de Ñuble.",
+    "dato_curioso": "Alberga las termas de Chillán y numerosos centros de esquí en la precordillera."
   },
   {
     "code": "05701",
@@ -4015,7 +4873,10 @@
     "superficie": 186,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Felipe de Aconcagua",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Felipe V de España - Rey en cuyo honor fue fundada la ciudad en 1740",
+    "hecho": "Fundada en 1740 por orden real, fue capital de la Intendencia de Aconcagua.",
+    "dato_curioso": "Es conocida como 'La Ciudad de las Palmeras' y capital provincial del Aconcagua."
   },
   {
     "code": "06301",
@@ -4029,7 +4890,10 @@
     "superficie": 2441,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Fernando VI de España - Rey que dio nombre a la ciudad fundada en 1742",
+    "hecho": "Fundada en 1742, fue importante centro administrativo y militar de la Colonia.",
+    "dato_curioso": "Es capital provincial de Colchagua, importante zona vitivinícola con viñas de exportación."
   },
   {
     "code": "12104",
@@ -4043,7 +4907,10 @@
     "superficie": 6883.7,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Magallanes",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Colonos patagónicos - Primeros pobladores de las estancias ganaderas australes",
+    "hecho": "Fundada en 1982, es una de las comunas más despobladas y australes de Chile.",
+    "dato_curioso": "Alberga el cementerio de ballenas de Bahía Lomas, con restos de cetáceos prehistóricos."
   },
   {
     "code": "16108",
@@ -4057,7 +4924,10 @@
     "superficie": 3636,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Ignacio de Loyola - Santo jesuita en cuyo honor fue nombrada la comuna",
+    "hecho": "Fundada en 1954, es una de las comunas más jóvenes de Ñuble, agrícola y ganadera.",
+    "dato_curioso": "Su economía se basa en la agricultura tradicional del secano interior de Ñuble."
   },
   {
     "code": "07406",
@@ -4071,7 +4941,10 @@
     "superficie": 1313,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Francisco Javier - Santo jesuita patrono de la ciudad fundada en 1755",
+    "hecho": "Fundada en 1755, fue importante centro colonial y militar en el Valle del Maule.",
+    "dato_curioso": "Produce vinos premiados internacionalmente y es parte de la Ruta del Vino del Maule."
   },
   {
     "code": "13129",
@@ -4085,7 +4958,10 @@
     "superficie": 97,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Joaquín - Santo patrono de la antigua parroquia colonial de la zona",
+    "hecho": "Fue comuna rural hasta mediados del siglo XX, luego absorbida por el crecimiento de Santiago.",
+    "dato_curioso": "Alberga la Pontificia Universidad Católica de Chile en su campus San Joaquín."
   },
   {
     "code": "13203",
@@ -4099,7 +4975,10 @@
     "superficie": 4994.8,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Cordillera",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José - Santo patrono de la parroquia minera colonial del cajón del Maipo",
+    "hecho": "Fundada en 1791, fue importante centro minero de plata durante la Colonia.",
+    "dato_curioso": "Es puerta de entrada al Cajón del Maipo, destino turístico de montaña más cercano a Santiago."
   },
   {
     "code": "10306",
@@ -4113,7 +4992,10 @@
     "superficie": 1517,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Bajo"
+    "idh": "Bajo",
+    "personaje": "Comunidad mapuche-huilliche - Habitantes ancestrales de la costa de Osorno",
+    "hecho": "Fundada en 1979, tiene la mayor proporción de población indígena huilliche de Los Lagos.",
+    "dato_curioso": "Es territorio ancestral huilliche con fuerte presencia de comunidades y lengua mapuche."
   },
   {
     "code": "13130",
@@ -4127,7 +5009,10 @@
     "superficie": 100,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Arcángel Miguel - Patrono de la antigua parroquia colonial de la zona",
+    "hecho": "Fue comuna rural hasta principios del siglo XX, luego urbanizada por el crecimiento de Santiago.",
+    "dato_curioso": "Concentra importante actividad comercial en el sector de Gran Avenida y el Mall Plaza Sur."
   },
   {
     "code": "16305",
@@ -4141,7 +5026,10 @@
     "superficie": 4905,
     "regionShow": "Ñuble",
     "provinciaShow": "Punilla",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Nicolás de Bari - Santo patrono de la parroquia fundacional de la comuna",
+    "hecho": "Fundada en 1935, es una de las comunas más jóvenes de Ñuble, agrícola y ganadera.",
+    "dato_curioso": "Su economía se basa en la agricultura de secano y la ganadería extensiva."
   },
   {
     "code": "10307",
@@ -4155,7 +5043,10 @@
     "superficie": 6373,
     "regionShow": "Los Lagos",
     "provinciaShow": "Osorno",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Apóstol Pablo - Santo patrono de la misión jesuita colonial de Chiloé",
+    "hecho": "Fundada en 1979, fue territorio de misiones jesuitas durante la colonización de Chiloé.",
+    "dato_curioso": "Es una comuna rural de Llanquihue con economía basada en la agricultura y ganadería."
   },
   {
     "code": "13505",
@@ -4169,7 +5060,10 @@
     "superficie": 788,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Melipilla",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Apóstol Pedro - Santo patrono de la antigua parroquia colonial de Melipilla",
+    "hecho": "Fundada en 1896, fue importante centro agrícola del secano costero de la Región Metropolitana.",
+    "dato_curioso": "Produce vino y cuenta con viñas tradicionales del Valle de Melipilla."
   },
   {
     "code": "02203",
@@ -4183,7 +5077,10 @@
     "superficie": 23439,
     "regionShow": "Antofagasta",
     "provinciaShow": "El Loa",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Gustavo Le Paige - Arqueólogo jesuita que fundó el museo regional en 1955",
+    "hecho": "Fue capital del señorío atacameño prehispánico y centro ceremonial indígena milenario.",
+    "dato_curioso": "Es el principal destino astroturístico de Chile, con los cielos más limpios del mundo."
   },
   {
     "code": "08108",
@@ -4197,7 +5094,10 @@
     "superficie": 1125,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de la Paz - Gobernador español que pacificó la zona en el siglo XVII",
+    "hecho": "Fundada en 1995, es una de las comunas más jóvenes de Biobío, segregada de Concepción.",
+    "dato_curioso": "Es la comuna de más rápido crecimiento del Gran Concepción, con desarrollo inmobiliario moderno."
   },
   {
     "code": "07110",
@@ -4211,7 +5111,10 @@
     "superficie": 2635,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola tradicional, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1833, es una de las comunas más pequeñas del Maule",
+    "dato_curioso": "Su economía se basa principalmente en la producción de vino y cultivos tradicionales"
   },
   {
     "code": "13131",
@@ -4225,7 +5128,10 @@
     "superficie": 7,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gladys Marín, política comunista y primera mujer candidata presidencial chilena",
+    "hecho": "Fundada en 1981 tras división de La Granja, creada durante dictadura militar",
+    "dato_curioso": "Originalmente era parte de los fundos agrícolas de la familia Cousiño"
   },
   {
     "code": "08310",
@@ -4239,7 +5145,10 @@
     "superficie": 924,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "San Rosendo, obispo español del siglo X que da nombre a la comuna",
+    "hecho": "Importante nudo ferroviario desde 1875, conecta líneas hacia Concepción y Temuco",
+    "dato_curioso": "Fue escenario de importantes batallas durante la Guerra de Arauco colonial"
   },
   {
     "code": "06117",
@@ -4253,7 +5162,10 @@
     "superficie": 4978,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Cachapoal",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Manuel Rodríguez, guerrillero patriota que operó en la zona durante independencia",
+    "hecho": "Fundada en 1585, fue uno de los primeros asentamientos españoles en Colchagua",
+    "dato_curioso": "Es conocida como la Capital Nacional del Rodeo Chileno desde 1949"
   },
   {
     "code": "08311",
@@ -4267,7 +5179,10 @@
     "superficie": 1254.9,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona mapuche pehuenche, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1898, su nombre honra a Santa Bárbara, patrona de mineros",
+    "dato_curioso": "Está ubicada en la entrada del Alto Biobío, territorio pehuenche ancestral"
   },
   {
     "code": "06310",
@@ -4281,7 +5196,10 @@
     "superficie": 4195,
     "regionShow": "Lib. Gral. Bernardo O'Higgins",
     "provinciaShow": "Colchagua",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Familia Errázuriz, fundadores de importantes viñas del valle de Colchagua",
+    "hecho": "Fundada en 1891, devastada por terremoto de 1985 que destruyó su centro histórico",
+    "dato_curioso": "Capital del vino chileno, alberga el Museo de Colchagua con momias precolombinas"
   },
   {
     "code": "08109",
@@ -4295,7 +5213,10 @@
     "superficie": 7312,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona mapuche histórica, sin figura nacional destacada del período republicano",
+    "hecho": "Fundada como fuerte español en 1626, destruida múltiples veces durante Guerra de Arauco",
+    "dato_curioso": "Fue el último fuerte español en la frontera del Biobío durante período colonial"
   },
   {
     "code": "05706",
@@ -4309,7 +5230,10 @@
     "superficie": 1663,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Felipe de Aconcagua",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola del valle de Aconcagua, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1897, originalmente fue parte de la hacienda San Isidro",
+    "dato_curioso": "Su economía se centra en cultivos de paltos y cítricos del valle"
   },
   {
     "code": "13101",
@@ -4323,7 +5247,10 @@
     "superficie": 232,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Pedro de Valdivia, conquistador español fundador de Santiago en 1541",
+    "hecho": "Fundada el 12 de febrero de 1541, capital de Chile y centro político del país",
+    "dato_curioso": "Alberga La Moneda, el Palacio Presidencial bombardeado durante golpe de 1973"
   },
   {
     "code": "05606",
@@ -4337,7 +5264,10 @@
     "superficie": 536,
     "regionShow": "Valparaíso",
     "provinciaShow": "San Antonio",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Zona agrícola y costera, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1995, es una de las comunas más jóvenes de Chile",
+    "dato_curioso": "Sus playas rocosas son visitadas por lobos marinos y aves migratorias"
   },
   {
     "code": "02103",
@@ -4351,7 +5281,10 @@
     "superficie": 12886,
     "regionShow": "Antofagasta",
     "provinciaShow": "Antofagasta",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "José Santos Ossa, descubridor de salitre en el desierto de Atacama",
+    "hecho": "Fundada en 1997, nace como campamento minero de Chuquicamata y Spence",
+    "dato_curioso": "Es una de las comunas más áridas del mundo, sin vegetación nativa"
   },
   {
     "code": "13601",
@@ -4365,7 +5298,10 @@
     "superficie": 126,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Talagante",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Javiera Carrera, patriota que visitó la zona durante guerras de independencia",
+    "hecho": "Fundada en 1742, fue zona agrícola de haciendas coloniales españolas",
+    "dato_curioso": "Su nombre proviene del mapudungún 'talkan' que significa harina tostada"
   },
   {
     "code": "07101",
@@ -4379,7 +5315,10 @@
     "superficie": 232,
     "regionShow": "Maule",
     "provinciaShow": "Talca",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Bernardo O'Higgins, firmó Acta de Independencia en Talca en 1818",
+    "hecho": "Fundada en 1692, fue capital provisional durante guerras de independencia en 1814",
+    "dato_curioso": "La Plaza de Armas conserva la estatua ecuestre de O'Higgins más antigua"
   },
   {
     "code": "08110",
@@ -4393,7 +5332,10 @@
     "superficie": 923,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Arturo Prat, héroe naval que zarpó desde Talcahuano en Guerra del Pacífico",
+    "hecho": "Fundada en 1764, es la principal base naval de Chile desde 1888",
+    "dato_curioso": "Fue bombardeada por corsarios durante independencia y reconstruida tres veces"
   },
   {
     "code": "02104",
@@ -4407,7 +5349,10 @@
     "superficie": 20405.1,
     "regionShow": "Antofagasta",
     "provinciaShow": "Antofagasta",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Santos Ossa, explorador minero del Norte Grande en siglo XIX",
+    "hecho": "Fundada en 1858, fue importante puerto salitrero durante boom del salitre",
+    "dato_curioso": "Conserva el único ferrocarril patrimonial funcionando del Norte Grande"
   },
   {
     "code": "09101",
@@ -4421,7 +5366,10 @@
     "superficie": 464,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pablo Neruda, poeta Nobel que vivió su infancia en Temuco",
+    "hecho": "Fundada en 1881 tras ocupación de La Araucanía, sobre territorio mapuche ancestral",
+    "dato_curioso": "Capital de La Araucanía, es la ciudad más grande del sur de Chile"
   },
   {
     "code": "07308",
@@ -4435,7 +5383,10 @@
     "superficie": 6184,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola del Maule, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1865, fue parte de las haciendas coloniales del valle central",
+    "dato_curioso": "Su nombre proviene del mapudungún 'thenu' que significa encontrarse o juntarse"
   },
   {
     "code": "09117",
@@ -4449,7 +5400,10 @@
     "superficie": 6499,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Teodoro Schmidt, colonizador alemán que llegó a La Araucanía en 1887",
+    "hecho": "Fundada en 1900, creada durante colonización chilena-alemana de La Araucanía",
+    "dato_curioso": "Conserva tradiciones mapuche-lafkenche y alemanas en convivencia cultural única"
   },
   {
     "code": "03103",
@@ -4463,7 +5417,10 @@
     "superficie": 11191,
     "regionShow": "Atacama",
     "provinciaShow": "Copiapó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Diego de Almagro, explorador que atravesó la zona en 1536",
+    "hecho": "Fundada en 1789, su nombre proviene del color amarillento de sus tierras áridas",
+    "dato_curioso": "Alberga importantes yacimientos mineros de oro, plata y cobre explotados desde época colonial"
   },
   {
     "code": "13303",
@@ -4477,7 +5434,10 @@
     "superficie": 653,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Chacabuco",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Zona agrícola cordillerana, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1791, fue territorio de haciendas coloniales del norte de Santiago",
+    "dato_curioso": "Su nombre proviene del mapudungún 'tilhtilh' que significa desnudo o pelado"
   },
   {
     "code": "12303",
@@ -4491,7 +5451,10 @@
     "superficie": 10758.9,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Tierra del Fuego",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Julius Popper, explorador rumano que buscó oro en Tierra del Fuego 1886",
+    "hecho": "Fundada en 1979, es la comuna menos poblada de Chile continental",
+    "dato_curioso": "Su territorio incluye parte de Tierra del Fuego y pampa patagónica extrema"
   },
   {
     "code": "08207",
@@ -4505,7 +5468,10 @@
     "superficie": 6244,
     "regionShow": "Biobío",
     "provinciaShow": "Arauco",
-    "idh": "Bajo alto"
+    "idh": "Bajo alto",
+    "personaje": "Zona lafkenche ancestral, sin figura histórica nacional destacada del período republicano",
+    "hecho": "Fundada en 1986, conserva importante población mapuche-lafkenche costera",
+    "dato_curioso": "Sus bosques nativos de olivillo fueron declarados Reserva de Biosfera UNESCO"
   },
   {
     "code": "02301",
@@ -4519,7 +5485,10 @@
     "superficie": 4038.8,
     "regionShow": "Antofagasta",
     "provinciaShow": "Tocopilla",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Andrés Sabella, poeta del desierto nacido en Tocopilla en 1912",
+    "hecho": "Fundada en 1843, fue importante puerto salitrero y pesquero del Norte Grande",
+    "dato_curioso": "Es la ciudad más árida de Chile, sin precipitaciones registradas en décadas"
   },
   {
     "code": "09118",
@@ -4533,7 +5502,10 @@
     "superficie": 8604,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona mapuche ancestral, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1900, conserva fuerte presencia mapuche-lafkenche en el litoral",
+    "dato_curioso": "Su desembocadura del río Toltén es uno de los humedales más importantes del sur"
   },
   {
     "code": "08111",
@@ -4547,7 +5519,10 @@
     "superficie": 4945,
     "regionShow": "Biobío",
     "provinciaShow": "Concepción",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona pesquera y textil, sin figura histórica nacional única destacada",
+    "hecho": "Fundada en 1835, fue importante centro textil con fábricas Bellavista-Tomé desde 1865",
+    "dato_curioso": "Sus industrias textiles vistieron al ejército chileno durante Guerra del Pacífico"
   },
   {
     "code": "12402",
@@ -4561,7 +5536,10 @@
     "superficie": 6630,
     "regionShow": "Magallanes y Antártica Chilena",
     "provinciaShow": "Última Esperanza",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Lady Florence Dixie, exploradora británica que visitó la zona en 1879",
+    "hecho": "Fundada en 1959, alberga el Parque Nacional Torres del Paine desde 1959",
+    "dato_curioso": "Es Reserva de Biosfera UNESCO y uno de los destinos turísticos más visitados"
   },
   {
     "code": "11303",
@@ -4575,7 +5553,10 @@
     "superficie": 19710.6,
     "regionShow": "Aysén del General Carlos Ibáñez del Campo",
     "provinciaShow": "Capitán Prat",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona de colonización reciente, sin figura histórica destacada",
+    "hecho": "Fundada en 1955, es el pueblo construido íntegramente sobre pasarelas de ciprés",
+    "dato_curioso": "No tiene calles pavimentadas, solo 7 km de pasarelas de madera elevadas"
   },
   {
     "code": "09210",
@@ -4589,7 +5570,10 @@
     "superficie": 908,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Caupolicán, toqui mapuche que resistió conquista española en siglo XVI",
+    "hecho": "Fundada en 1878 como fuerte militar durante ocupación de La Araucanía",
+    "dato_curioso": "Su nombre proviene del mapudungún 'trayenko' que significa salto o cascada"
   },
   {
     "code": "16207",
@@ -4603,7 +5587,10 @@
     "superficie": 3131,
     "regionShow": "Ñuble",
     "provinciaShow": "Itata",
-    "idh": "Bajo medio"
+    "idh": "Bajo medio",
+    "personaje": "Zona agrícola tradicional, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1891, fue territorio fronterizo durante Guerra de Arauco colonial",
+    "dato_curioso": "Su nombre proviene del mapudungún 'trewa-ko' que significa agua de perro"
   },
   {
     "code": "08312",
@@ -4617,7 +5604,10 @@
     "superficie": 9149,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Tucapel, guerrero mapuche que participó en Batalla de Tucapel 1553",
+    "hecho": "Fundada en 1875, escenario de Batalla de Tucapel donde murió Pedro de Valdivia 1553",
+    "dato_curioso": "Conserva el fuerte Tucapel, sitio histórico de resistencia mapuche durante conquista"
   },
   {
     "code": "14101",
@@ -4631,7 +5621,10 @@
     "superficie": 1016,
     "regionShow": "Los Ríos",
     "provinciaShow": "Valdivia",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Pedro de Valdivia, conquistador español fundador de Valdivia en 1552",
+    "hecho": "Fundada en 1552, destruida en 1599 y refundada en 1645 tras rebelión mapuche",
+    "dato_curioso": "Capital de Los Ríos, conocida como la Perla del Sur por sus ríos navegables"
   },
   {
     "code": "03301",
@@ -4645,7 +5638,10 @@
     "superficie": 7084,
     "regionShow": "Atacama",
     "provinciaShow": "Huasco",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Ambrosio O'Higgins, virrey que fundó Vallenar en 1789",
+    "hecho": "Fundada en 1789, nombrada en honor a Ballenary, ciudad natal de O'Higgins en Irlanda",
+    "dato_curioso": "Fue devastada por aluvión en 2015, el más grave de su historia reciente"
   },
   {
     "code": "05101",
@@ -4659,7 +5655,10 @@
     "superficie": 4016,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Arturo Prat, héroe naval que zarpó desde Valparaíso en Guerra del Pacífico",
+    "hecho": "Fundada en 1536, fue principal puerto de Chile y sede del Congreso Nacional",
+    "dato_curioso": "Su casco histórico es Patrimonio de la Humanidad UNESCO desde 2003"
   },
   {
     "code": "07309",
@@ -4673,7 +5672,10 @@
     "superficie": 426,
     "regionShow": "Maule",
     "provinciaShow": "Curicó",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola y lacustre, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1897, su nombre proviene del mapudungún 'lugar donde hay juncos'",
+    "dato_curioso": "Alberga la laguna de Vichuquén, importante balneario de aguas dulces del Maule"
   },
   {
     "code": "09211",
@@ -4687,7 +5689,10 @@
     "superficie": 1256,
     "regionShow": "La Araucanía",
     "provinciaShow": "Malleco",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Reina Victoria de Inglaterra, en cuyo honor se nombró la ciudad en 1881",
+    "hecho": "Fundada en 1881 durante ocupación de La Araucanía, sobre territorio mapuche",
+    "dato_curioso": "Conserva el Museo Histórico Ferroviario Pablo Neruda con locomotoras antiguas"
   },
   {
     "code": "04106",
@@ -4701,7 +5706,10 @@
     "superficie": 7610,
     "regionShow": "Coquimbo",
     "provinciaShow": "Elqui",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Gabriela Mistral, poeta Nobel nacida en Vicuña en 1889",
+    "hecho": "Fundada en 1821, cuna de Gabriela Mistral, primera Nobel latinoamericana 1945",
+    "dato_curioso": "Alberga observatorios astronómicos por sus cielos despejados todo el año"
   },
   {
     "code": "09119",
@@ -4715,7 +5723,10 @@
     "superficie": 1420.9,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona mapuche ancestral, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1897, su nombre proviene del mapudungún 'piedra negra' o lava",
+    "dato_curioso": "Está ubicada al pie del volcán Villarrica, uno de los más activos del mundo"
   },
   {
     "code": "07407",
@@ -4729,7 +5740,10 @@
     "superficie": 190,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Zona agrícola del Maule, sin figura histórica nacional destacada",
+    "hecho": "Fundada en 1852, fue parte de haciendas coloniales del valle central",
+    "dato_curioso": "Su nombre proviene del carácter festivo de sus primeros pobladores colonos"
   },
   {
     "code": "05804",
@@ -4743,7 +5757,10 @@
     "superficie": 97,
     "regionShow": "Valparaíso",
     "provinciaShow": "Marga Marga",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Colonos alemanes que fundaron la ciudad en 1896",
+    "hecho": "Fundada en 1896 por inmigrantes alemanes, originalmente llamada Estación Peñablanca",
+    "dato_curioso": "Conserva arquitectura germana y tradiciones cerveceras de sus fundadores alemanes"
   },
   {
     "code": "09120",
@@ -4757,7 +5774,10 @@
     "superficie": 1291.1,
     "regionShow": "La Araucanía",
     "provinciaShow": "Cautín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Gerónimo de Alderete, conquistador español fundador de Villarrica en 1552",
+    "hecho": "Fundada en 1552, destruida en 1602 y refundada en 1883 tras ocupación Araucanía",
+    "dato_curioso": "Su nombre proviene del oro encontrado por españoles en el río Toltén cercano"
   },
   {
     "code": "05109",
@@ -4771,7 +5791,10 @@
     "superficie": 1216,
     "regionShow": "Valparaíso",
     "provinciaShow": "Valparaíso",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "José Francisco Vergara, fundador de Viña del Mar en 1874",
+    "hecho": "Fundada en 1874, sede del Festival Internacional de la Canción desde 1960",
+    "dato_curioso": "Capital turística de Chile, conocida como Ciudad Jardín por sus parques y playas"
   },
   {
     "code": "13132",
@@ -4785,7 +5808,10 @@
     "superficie": 283,
     "regionShow": "Metropolitana de Santiago",
     "provinciaShow": "Santiago",
-    "idh": "Muy alto"
+    "idh": "Muy alto",
+    "personaje": "Zona agrícola mapuche, sin figura histórica del período colonial destacada",
+    "hecho": "Fundada en 1991, era zona agrícola hasta urbanización en años 1980-1990",
+    "dato_curioso": "Su nombre proviene del mapudungún 'wütrakura' que significa gran piedra"
   },
   {
     "code": "07408",
@@ -4799,7 +5825,10 @@
     "superficie": 262,
     "regionShow": "Maule",
     "provinciaShow": "Linares",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "José Miguel Carrera, patriota que luchó en Batalla de Yerbas Buenas 1813",
+    "hecho": "Fundada en 1850, escenario de Batalla de Yerbas Buenas en 1813 durante independencia",
+    "dato_curioso": "Su nombre proviene de las hierbas medicinales abundantes en la zona colonial"
   },
   {
     "code": "08313",
@@ -4813,7 +5842,10 @@
     "superficie": 727,
     "regionShow": "Biobío",
     "provinciaShow": "Biobío",
-    "idh": "Bajo alto"
+    "idh": "Bajo alto",
+    "personaje": "Zona fronteriza colonial, sin figura histórica nacional única destacada",
+    "hecho": "Fundada en 1585, destruida durante rebelión mapuche de 1655 y refundada en 1585",
+    "dato_curioso": "Alberga el Cristo de la Misericordia, estatua gigante visible desde la Ruta 5"
   },
   {
     "code": "16109",
@@ -4827,7 +5859,10 @@
     "superficie": 8235,
     "regionShow": "Ñuble",
     "provinciaShow": "Diguillín",
-    "idh": "Medio"
+    "idh": "Medio",
+    "personaje": "Manuel Bulnes, presidente chileno que venció en Batalla de Yungay 1839",
+    "hecho": "Fundada en 1842, nombrada en honor a Batalla de Yungay en Perú 1839",
+    "dato_curioso": "Conserva plaza con monumento a la victoria chilena en Guerra contra Confederación"
   },
   {
     "code": "05405",
@@ -4841,6 +5876,9 @@
     "superficie": 288,
     "regionShow": "Valparaíso",
     "provinciaShow": "Petorca",
-    "idh": "Alto"
+    "idh": "Alto",
+    "personaje": "Familias aristocráticas que fundaron balneario exclusivo en 1890s",
+    "hecho": "Fundada en 1892, fue balneario exclusivo de aristocracia chilena desde fines siglo XIX",
+    "dato_curioso": "Conserva arquitectura patrimonial de mansiones veraniegas de élite santiaguina histórica"
   }
 ]

@@ -28,11 +28,13 @@ const CheckIcon = ({
   label,
   value,
   subLabel,
+  delay = 0,
 }: {
   status: boolean | "higher" | "lower" | "equal";
   label: string;
   value?: string;
   subLabel?: string;
+  delay?: number;
 }) => {
   let icon = "\u2717"; // ✗
   let stampClass = "stamp-wrong";
@@ -57,19 +59,34 @@ const CheckIcon = ({
       <div className="text-[8px] md:text-xs text-ink/40 uppercase font-display font-bold tracking-wider mb-0 md:mb-0.5 truncate max-w-full">
         {label}
       </div>
-      <div className={clsx("stamp-check", stampClass)}>{icon}</div>
+      <motion.div
+        initial={{ scale: 0, rotate: -45 }}
+        animate={{ scale: 1, rotate: -3 }}
+        transition={{
+          delay,
+          type: "spring",
+          stiffness: 200,
+          damping: 12,
+        }}
+        className={clsx("stamp-check", stampClass)}
+      >
+        {icon}
+      </motion.div>
       {value && (
-        <div
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: delay + 0.2 }}
           className={clsx(
             "text-[8px] md:text-[10px] font-mono leading-tight text-center mt-0.5 md:mt-1 truncate max-w-full px-0.5",
             valueColor
           )}
         >
           {value}
-        </div>
+        </motion.div>
       )}
       {subLabel && (
-        <div className="text-[7px] md:text-[9px] text-ink/30 text-center leading-none mt-0.5 hidden sm:block font-body">
+        <div className="text-[7px] md:text-[9px] text-ink/50 text-center leading-none mt-0.5 hidden sm:block font-body">
           {subLabel}
         </div>
       )}
@@ -87,7 +104,8 @@ export const GuessRow = ({ guess }: GuessRowProps) => {
       initial={{ opacity: 0, x: -15 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.4 }}
-      className="bg-parchment rounded-xl border border-sepia/60 shadow-[0_2px_8px_rgba(139,119,86,0.1)] mb-2 overflow-hidden hover:border-sepia transition-colors"
+      whileHover={{ scale: 1.01 }}
+      className="bg-parchment rounded-xl border border-sepia/60 shadow-[0_2px_8px_rgba(139,119,86,0.1)] mb-2 overflow-hidden hover:border-gold/60 hover:shadow-[0_4px_12px_rgba(196,148,58,0.15)] transition-all cursor-default"
     >
       <div className="flex items-center gap-2 p-2 md:p-3 border-b border-sepia/30 bg-parchment-dark/30">
         <div className="flex-1 min-w-0">
@@ -103,14 +121,24 @@ export const GuessRow = ({ guess }: GuessRowProps) => {
         </div>
 
         <div className="flex flex-col items-end gap-1">
-          <div
+          <motion.div
+            animate={
+              guess.temperature === "burning"
+                ? { scale: [1, 1.1, 1] }
+                : {}
+            }
+            transition={{
+              duration: 0.6,
+              repeat: guess.temperature === "burning" ? Infinity : 0,
+              repeatDelay: 0.4,
+            }}
             className={clsx(
               "px-2 md:px-3 py-0.5 md:py-1 rounded text-[10px] md:text-xs font-mono font-bold shadow-sm border",
               tempClass
             )}
           >
             {Math.round(guess.distance)} km
-          </div>
+          </motion.div>
         </div>
       </div>
 
@@ -120,11 +148,13 @@ export const GuessRow = ({ guess }: GuessRowProps) => {
           status={checks.region}
           label="Reg."
           value={checks.region ? "IGUAL" : "DIST."}
+          delay={0.1}
         />
         <CheckIcon
           status={checks.province}
           label="Prov."
           value={checks.province ? "IGUAL" : "DIST."}
+          delay={0.2}
         />
         <CheckIcon
           status={checks.population}
@@ -137,29 +167,62 @@ export const GuessRow = ({ guess }: GuessRowProps) => {
                 : "="
           }
           subLabel="TARGET"
+          delay={0.3}
         />
         <CheckIcon
-          status={checks.idh}
-          label="IDH"
+          status={checks.density}
+          label="Dens."
           value={
-            guess.comuna.idh ? guess.comuna.idh.substring(0, 4) + ".." : "?"
+            checks.density === "higher"
+              ? "+"
+              : checks.density === "lower"
+                ? "-"
+                : "="
           }
+          subLabel="TARGET"
+          delay={0.4}
         />
         <CheckIcon
           status={checks.capital}
           label="Cap."
           value={checks.capital ? "SI" : "NO"}
           subLabel={guess.comuna.code.endsWith("01") ? "CAP." : "NO"}
+          delay={0.5}
         />
       </div>
 
       {/* Conditional Direction/GPS */}
-      {showDirection ? (
-        <div className="bg-forest/10 text-forest text-[9px] md:text-[10px] py-1 md:py-1.5 text-center border-t border-forest/20 font-display font-bold tracking-[0.1em] md:tracking-[0.2em] flex items-center justify-center gap-1 md:gap-2">
-          BRUJULA: {direction} RUMBO {distance === 0 ? "LLEGADA" : "DESTINO"}
+      {/* Distance penalty indicator */}
+      {guess.cost > 1 && (
+        <div className="bg-terracotta/10 text-terracotta text-[8px] md:text-[9px] py-0.5 md:py-1 text-center border-t border-terracotta/20 font-display font-bold tracking-wider">
+          EXPEDICION LEJANA — doble costo de intento
         </div>
+      )}
+
+      {showDirection ? (
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{
+            delay: 0.6,
+            duration: 0.5,
+            type: "spring",
+            stiffness: 150,
+          }}
+          className="bg-forest/10 text-forest text-[9px] md:text-[10px] py-1 md:py-1.5 text-center border-t border-forest/20 font-display font-bold tracking-[0.1em] md:tracking-[0.2em] flex items-center justify-center gap-1 md:gap-2 relative overflow-hidden"
+        >
+          <motion.div
+            initial={{ x: "-100%" }}
+            animate={{ x: "100%" }}
+            transition={{ delay: 0.6, duration: 0.8 }}
+            className="absolute inset-0 bg-gradient-to-r from-transparent via-forest/20 to-transparent"
+          />
+          <span className="relative z-10">
+            BRUJULA: {direction} RUMBO {distance === 0 ? "LLEGADA" : "DESTINO"}
+          </span>
+        </motion.div>
       ) : (
-        <div className="bg-parchment-dark/40 text-ink/30 text-[8px] md:text-[9px] py-0.5 md:py-1 text-center border-t border-sepia/20 font-body italic tracking-wider">
+        <div className="bg-parchment-dark/40 text-ink/50 text-[8px] md:text-[9px] py-0.5 md:py-1 text-center border-t border-sepia/20 font-body italic tracking-wider">
           Brujula bloqueada — mejora precision
         </div>
       )}

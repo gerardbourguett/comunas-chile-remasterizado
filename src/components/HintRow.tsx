@@ -19,6 +19,9 @@ export const HintRow = ({ hint }: HintRowProps) => {
           <span className="text-[10px] md:text-xs text-gold uppercase font-display font-bold tracking-widest">
             Pista: {hint.label}
           </span>
+          <span className="text-[9px] md:text-[10px] text-gold/60 font-mono">
+            ({hint.cost} {hint.cost === 1 ? "intento" : "intentos"})
+          </span>
         </div>
         <span className="font-display font-bold text-navy text-sm md:text-base">
           {hint.value}

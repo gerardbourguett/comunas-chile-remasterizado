@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(bun run build:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(gh api:*)",
+      "Bash(where:*)",
+      "WebFetch(domain:comunas-chile-remasterizado.vercel.app)",
+      "WebFetch(domain:comunas-chile.vercel.app)",
+      "Bash(test:*)",
+      "Bash(timeout 10 bun dev:*)",
+      "Bash(bun add:*)",
+      "Bash(supabase:*)",
+      "Bash(npx supabase:*)",
+      "Bash(npx tsc:*)",
+      "Bash(bunx tsc:*)",
+      "Bash(bun -e:*)",
+      "Bash(ls:*)",
+      "Bash(bun run:*)",
+      "Bash(echo:*)"
+    ]
+  }
+}

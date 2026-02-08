@@ -37,7 +37,8 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
       >
         <div className="relative">
           <Combobox.Input
-            className="w-full bg-parchment border border-sepia rounded-xl py-3 md:py-4 px-4 md:px-5 text-base md:text-lg text-navy placeholder-ink/30 focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold transition-all font-body italic shadow-[inset_0_2px_4px_rgba(139,119,86,0.1)]"
+            aria-label="Buscar comuna"
+            className="w-full bg-parchment border-2 border-sepia rounded-xl py-3 md:py-4 px-4 md:px-5 text-base md:text-lg text-navy placeholder-ink/30 focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/20 transition-all font-body italic shadow-[inset_0_2px_4px_rgba(139,119,86,0.1)] hover:border-gold/50 hover:shadow-[inset_0_2px_6px_rgba(196,148,58,0.1)]"
             value={query}
             onChange={(event: ChangeEvent<HTMLInputElement>) =>
               setQuery(event.target.value)
@@ -45,6 +46,13 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
             placeholder="Escribe una comuna..."
             autoComplete="off"
           />
+          {query && (
+            <motion.div
+              initial={{ scale: 0 }}
+              animate={{ scale: 1 }}
+              className="absolute right-3 top-1/2 -translate-y-1/2 w-2 h-2 bg-gold rounded-full"
+            />
+          )}
         </div>
 
         <AnimatePresence>
@@ -56,26 +64,54 @@ export const GuessInput = ({ onGuess, disabled, comunas }: GuessInputProps) => {
               exit={{ opacity: 0, y: -10 }}
               className="absolute z-50 w-full mt-2 bg-parchment-light border border-sepia rounded-xl shadow-[0_4px_16px_rgba(139,119,86,0.15)] overflow-hidden py-1 max-h-60 overflow-y-auto"
             >
-              {filteredComunas.map((comuna) => (
+              {filteredComunas.map((comuna, index) => (
                 <Combobox.Option
                   key={comuna.code}
                   value={comuna}
+                  as={motion.li}
+                  initial={{ opacity: 0, x: -10 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: index * 0.05 }}
                   className={({ active }) =>
                     clsx(
-                      "cursor-pointer select-none py-3 px-5 transition-colors border-b border-sepia/30 last:border-none",
+                      "cursor-pointer select-none py-3 px-5 transition-all border-b border-sepia/30 last:border-none relative",
                       active
-                        ? "bg-gold/10 text-terracotta"
+                        ? "bg-gold/10 text-terracotta pl-7"
                         : "text-navy"
                     )
                   }
                 >
-                  <span className="font-display font-bold block">{comuna.nombre}</span>
-                  <span className="text-[10px] text-ink/40 font-body uppercase tracking-wider">
-                    {comuna.regionShow}
-                  </span>
+                  {({ active }) => (
+                    <>
+                      {active && (
+                        <motion.span
+                          layoutId="active-indicator"
+                          className="absolute left-3 top-1/2 -translate-y-1/2 text-gold"
+                        >
+                          ›
+                        </motion.span>
+                      )}
+                      <span className="font-display font-bold block">{comuna.nombre}</span>
+                      <span className="text-[10px] text-ink/60 font-body uppercase tracking-wider">
+                        {comuna.regionShow}
+                      </span>
+                    </>
+                  )}
                 </Combobox.Option>
               ))}
             </Combobox.Options>
+          )}
+          {query.length >= 2 && filteredComunas.length === 0 && (
+            <motion.div
+              initial={{ opacity: 0, y: -10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              className="absolute z-50 w-full mt-2 bg-parchment-light border border-sepia/60 rounded-xl shadow-[0_4px_16px_rgba(139,119,86,0.1)] py-4 px-5 text-center"
+            >
+              <p className="text-sm text-ink/50 font-body italic">
+                No se encontraron comunas con "{query}"
+              </p>
+            </motion.div>
           )}
         </AnimatePresence>
       </Combobox>

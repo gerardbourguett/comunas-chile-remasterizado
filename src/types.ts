@@ -11,6 +11,9 @@ export interface Comuna {
   regionShow?: string;
   provinciaShow?: string;
   idh?: string;
+  personaje?: string;
+  hecho?: string;
+  dato_curioso?: string;
 }
 
 export interface Guess {
@@ -19,20 +22,22 @@ export interface Guess {
   direction: string;
   percent: number;
   temperature: string;
+  cost: number;
   checks: {
     region: boolean;
     province: boolean;
     population: "higher" | "lower" | "equal";
-    idh: boolean;
+    density: "higher" | "lower" | "equal";
     capital: boolean;
   };
   showDirection: boolean;
 }
 
 export interface Hint {
-  type: "region" | "province" | "letter";
+  type: "zona" | "region" | "province";
   label: string;
   value: string;
+  cost: number;
 }
 
 export type TimelineEntry =
